@@ -1,3 +1,5 @@
+import { greeceDestinations } from './greece-destinations'
+
 export type HotelPick = {
   name: string
   neighbourhood: string
@@ -907,6 +909,7 @@ The "Reserved Taxi" Cancellation Scam: During peak season, local private taxi dr
     hotels: [{ name: 'Key Hotel', neighbourhood: 'Konak Waterfront', description: 'A contemporary boutique hotel in a restored waterfront building with gulf views.', priceBand: 'Check current rates', href: hotelLink }],
     quickFacts: { bestFor: 'Waterfront city life, markets and archaeological day trips', idealStay: '2–3 days', bestMonths: 'April–June, September–October', airportToCentre: 'Adnan Menderes Airport (ADB) connects to the centre by İZBAN rail, bus and taxi.' },
   },
+  ...greeceDestinations,
 ]
 
 export const countryFilters = ['Spain', 'Portugal', 'Italy', 'Turkey', 'France', 'Greece']
