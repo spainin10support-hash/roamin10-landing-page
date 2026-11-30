@@ -1,3 +1,6 @@
+import { canaryDestinations } from './canary-destinations'
+import { greeceDestinations } from './greece-destinations'
+
 export type HotelPick = {
   name: string
   neighbourhood: string
@@ -576,7 +579,340 @@ Beach-club pricing: Ask for the full price list, including the exact row, before
       { question: 'When do ferries run on the Amalfi Coast?', answer: 'Routes and frequency vary by season, port and weather. Check the operator timetable close to travel and keep a road option in mind.' },
     ],
   },
+  {
+    name: 'Cinque Terre',
+    slug: 'cinque-terre',
+    country: 'Italy',
+    countrySlug: 'italy',
+    region: 'Liguria',
+    airport: 'PSA / GOA',
+    image: '/cinque-terre-manarola.jpg',
+    imageData: {
+      src: '/cinque-terre-manarola.jpg',
+      alt: 'Manarola’s pastel houses clustered on a rocky Ligurian coastline, viewed across the sea.',
+      caption: 'Manarola and the Cinque Terre coastline, photographed from Corniglia.',
+      credit: 'Timothy A. Gonsalves via Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:NW_Manarola_Cinque_Terre_Sep23_A7C_06713.jpg',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    },
+    weather: 'Coastal Mediterranean climate',
+    weatherDetails: { temp: 18, condition: 'Mild coastal climate', wind: 'Sea breezes', sunlight: 'Long summer days' },
+    highlights: 'Five villages · Coastal trails · Ligurian food',
+    description: 'Candy-colored fishing hamlets stacked vertically on rugged Ligurian sea cliffs, dry-stone terraced vineyards dropping into deep turquoise waves, and crisp sips of chilled Sciacchetrà wine.',
+    whyVisit: `Carved into the rugged sea cliffs of eastern Liguria, the Cinque Terre ("Five Lands") is a coastal national park where human grit and dramatic Mediterranean geology have coexisted for centuries. For hundreds of years, these five tiny fishing hamlets—Monterosso al Mare, Vernazza, Corniglia, Manarola, and Riomaggiore—were virtually cut off from the rest of Italy, accessible only by sea or by treacherous footpaths winding over the steep cliffs. To survive, generations of local farmers hand-built thousands of miles of dry-stone walls (muretti a secco), transforming sheer cliffs into fertile terraced vineyards that produce mineral-rich white wines. Today, connected by a scenic coastal rail line that tunnels through the rock, the Cinque Terre is one of the most recognizable and beloved landscapes in Europe.
+
+Each of the five villages carries its own distinct personality. Monterosso al Mare is the largest and only town with a wide, sandy swimming beach lined with colorful umbrellas and an old town dominated by medieval defense towers. Vernazza, perhaps the most photographed, features a natural sheltered harbor wrapped in vibrant ochre and pink houses, crowned by the ruined stone watchtower of Castello Doria. Corniglia sits perched dramatically atop a 100-meter-high promontory with no direct harbor access, reached via a steep brick staircase of 382 steps (Lardarina), which shields it from the heaviest tour bus crowds. Manarola is a painter’s dream of pastel houses cascading down a razor-sharp cliff into a rocky swimming cove, while Riomaggiore anchors the southern tip with steep alleys that plunge directly into a narrow, dramatic boat inlet.
+
+Because the Cinque Terre experiences intense midday crowds during peak season, the key to truly experiencing its magic lies in your timing. When the day-trippers depart on the evening trains back to Florence and Milan, the villages settle into an idyllic, authentic coastal silence. Dining here is deeply tied to the land and sea: fresh basil ground into vibrant Pesto alla Genovese served over handmade trofie pasta, tender Ligurian anchovies marinated in lemon juice and olive oil, and paper cones of crispy fried calamari eaten sitting directly on the seaside rocks as the waves crash below.`,
+    thingsToDo: [
+      'Sunset spritz on the rocks at Manarola. Buy a bottle of crisp local white wine (Cinque Terre DOC) and a slice of warm focaccia from a village bakery. Head down to the rocky harbor ledge of Manarola an hour before dusk. Sit on the rocks and watch the evening light illuminate the pastel facades of the village in brilliant fiery orange.',
+      'Hike the high trail between Vernazza and Monterosso. While the famous lower Sentiero Azzurro (Blue Path) can be crowded, hiking the high mountain trails through olive groves, pine forests, and terraced lemon vineyards rewards you with breathtaking panoramic views of the sea without the foot traffic.',
+      'Grab a "Cono di Frittura" in Riomaggiore. Stop at a street food hole-in-the-wall (like Tutti Fritti) in Riomaggiore. Order a steaming paper cone overflowing with flash-fried calamari, prawns, and local anchovies, spritz it with fresh lemon, and eat it while dangling your legs over the harbor boat ramp.',
+    ],
+    stayIn: 'La Torretta Lodge (Manarola) — An exceptional boutique retreat carved into the ancient village walls of Manarola. Featuring individually designed rooms adorned with contemporary art, panoramic sun terraces overlooking the sea, outdoor hot tubs, and personalized concierge service, it is the premier address in the Cinque Terre.',
+    scamShield: `The Cinque Terre Card Validation Fine: If you purchase a physical Cinque Terre Train Card at the station rather than a digital ticket on your phone, you must stamp and validate it in the green machine on the platform before stepping onto the train. Rail inspectors patrol aggressively, and failure to validate results in an immediate, non-negotiable €50 on-the-spot fine.
+
+The "Closed Trail" Guide Scam: Men near trailheads sometimes claim that hiking paths are closed or dangerous without hiring their private guided services. Trail statuses are managed officially by the Cinque Terre National Park; always check the official national park website or the info desk at the train station for real-time trail openings.
+
+Fake "Handmade" Pesto Stalls: Outdoor souvenir stalls frequently sell jars of bright green pesto labeled "Authentic Ligurian" that are mass-produced with sunflower oil and cashews instead of genuine extra virgin olive oil and pine nuts. Look for the DOP certification on the label or buy fresh pesto from local specialty grocers (alimentari).`,
+    hotels: [{ name: 'La Torretta Lodge', neighbourhood: 'Manarola · Cinque Terre', description: 'An exceptional boutique retreat carved into the ancient village walls, with art-filled rooms, sea-view terraces and outdoor hot tubs.', priceBand: 'Check current rates', href: hotelLink }],
+    quickFacts: { bestFor: 'Coastal villages, hiking and Ligurian food', idealStay: '2–3 days', bestMonths: 'May–June, September–October', airportToCentre: 'Pisa (PSA) and Genoa (GOA) are the closest major airports; continue by rail and check current connections.' },
+  },
+  {
+    name: 'Bologna',
+    slug: 'bologna',
+    country: 'Italy',
+    countrySlug: 'italy',
+    region: 'Emilia-Romagna',
+    airport: 'BLQ',
+    image: '/bologna-portico.jpg',
+    imageData: {
+      src: '/bologna-portico.jpg',
+      alt: 'A long vaulted portico with a succession of arches in Bologna.',
+      caption: 'Bologna’s porticoes, a defining feature of the city.',
+      credit: 'Ввласенко via Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Arcade_of_Sanctuary_of_the_Madonna_di_San_Luca,_Bologna,_Italy.jpg',
+      license: 'CC BY-SA 3.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/',
+    },
+    weather: 'Continental · warm summers',
+    weatherDetails: { temp: 15, condition: 'Four distinct seasons', wind: 'Generally light', sunlight: 'Sunny summers' },
+    highlights: 'UNESCO porticoes · Quadrilatero · Tagliatelle al ragù',
+    description: 'Endless terracotta porticoes, simmering cauldrons of slow-cooked meat ragù, buzzing university piazzas, and counters piled high with wafer-thin slices of sweet, silky mortadella.',
+    whyVisit: `Bologna is affectionately known across Italy by three titles: La Dotta (The Learned, home to the oldest university in the Western world, founded in 1088), La Rossa (The Red, referring both to its sea of terracotta-tiled roofs and its historic anti-fascist political soul), and above all, La Grassa (The Fat)—a well-earned badge honoring its status as the undisputed gastronomic capital of Italy. While international crowds flock to Rome, Venice, and Florence, Bologna remains refreshingly grounded, authentic, and lived-in. It is an intellectual, creative city where ancient medieval brickwork meets a youthful, progressive energy generated by more than 80,000 university students who fill the historic center with vibrant life.
+
+Bologna’s defining architectural feature is its breathtaking network of Porticoes—nearly 40 kilometers of covered arched walkways that line almost every street in the historic center, earning the entire city UNESCO World Heritage status. These porticoes act as an open-air living room, shielding pedestrians from summer sun and winter rain alike. At the city’s heart lies Piazza Maggiore, dominated by the grand, unfinished facade of the Basilica di San Petronio and the sensual bronze Fountain of Neptune. Rising dizzyingly above the city are the Two Towers (Due Torri)—Garisenda and Asinelli—medieval defensive towers built by rival noble families, leaning precariously over the red rooftops. Just steps from the main square lies the Quadrilatero, a vibrant medieval grid of narrow lanes that has served as the city’s open-air food market since Roman times.
+
+Eating in Bologna is not an activity; it is a sacred cultural responsibility. This is the birthplace of Italy's greatest culinary treasures: Parmigiano Reggiano, Prosciutto di Parma, Aceto Balsamico Tradizionale di Modena, and Mortadella. Local sfogline (master pasta makers) still hand-roll paper-thin egg pasta dough using wooden rolling pins every morning. Traditional trattorias serve silky Tagliatelle al Ragù (never call it "spaghetti bolognese"—an abomination to any local), delicate hand-folded Tortellini in Brodo (pork-and-cheese-stewed pasta floating in rich capon broth), and Gramigna con Salsiccia. Dining here is deeply convivial, rich, and remarkably affordable compared to northern Italian capitals.`,
+    thingsToDo: [
+      'The morning food pilgrimage through the Quadrilatero. Wander the narrow medieval lanes of Via Drapperie and Via Pescherie Vecchie. Admire overflowing counters at historic grocers like Salumeria Simoni and A.F. Tamburini, ordering fresh mortadella sliced so thin it’s translucent, paired with aged chunks of Parmigiano Reggiano.',
+      'Order authentic Tagliatelle al Ragù at a classic osteria. Book a table at a no-nonsense temple of Emilia-Romagna cuisine (like Trattoria di Via Serra or Osteria dell\'Orsa). Order fresh egg tagliatelle tossed in a rich, slow-simmered beef, pork, and wine ragù that has simmered for five hours.',
+      'Walk the world’s longest portico up to San Luca. Lace up your sneakers and walk the 3.8-kilometer continuous covered portico—comprising exactly 666 arched brick vaults—from the city center all the way up to the hilltop Sanctuary of the Madonna di San Luca for sweeping views of the city and the rolling hills of Emilia-Romagna.',
+    ],
+    stayIn: 'Grand Hotel Majestic già Baglioni — The only five-star luxury hotel in the historic center of Bologna, set inside an 18th-century palazzo designed by architect Alfonso Torreggiani. Featuring antique Carrara marble, original frescoes by the Carracci school, polished Murano glass chandeliers, and an ancient Roman road preserved beneath its foundations, it is the city’s grandest heritage address.',
+    scamShield: `The "Spaghetti Bolognese" Tourist Trap: Any restaurant in Bologna that advertises "Spaghetti Bolognese" on a chalkboard outside is an immediate, indisputable tourist trap catering to uninformed travelers. True ragù is always served with wide, flat egg tagliatelle (which allows the meat sauce to cling to the pasta), never thin dried spaghetti.
+
+Overcharging for "Balsamic Vinegar" Souvenirs: Street markets often sell bottles labeled "Balsamic Vinegar of Modena" for €30–€50 that are merely cheap industrial wine vinegar colored with caramel syrup. Look for the wax-sealed, bulb-shaped bottles labeled Aceto Balsamico Tradizionale di Modena DOP, aged for a minimum of 12 or 25 years.
+
+The University Arcade Bike Pickpockets: In the buzzing student neighborhoods around Via Zamboni and Piazza Verdi late on weekend nights, pickpockets on bicycles weave through dense crowds under the porticoes, grabbing phones from unwary hands. Keep your valuables zipped up.`,
+    hotels: [{ name: 'Grand Hotel Majestic già Baglioni', neighbourhood: 'Historic centre', description: 'Bologna’s grand heritage hotel in an 18th-century palazzo, with Carracci-school frescoes and a preserved Roman road beneath it.', priceBand: 'Check current rates', href: hotelLink }],
+    quickFacts: { bestFor: 'Food, historic arcades and university life', idealStay: '2–3 days', bestMonths: 'April–June, September–October', airportToCentre: 'The Marconi Express links Bologna Airport (BLQ) with Bologna Centrale; check the current service and ticket details.' },
+  },
+  {
+    name: 'Lake Como',
+    slug: 'lake-como',
+    country: 'Italy',
+    countrySlug: 'italy',
+    region: 'Lombardy',
+    airport: 'MXP / LIN',
+    image: '/lake-como-bellagio.jpg',
+    imageData: {
+      src: '/lake-como-bellagio.jpg',
+      alt: 'Bellagio and the fork of Lake Como seen from a passenger ferry on the lake.',
+      caption: 'Bellagio at the fork of Lake Como, viewed from the ferry.',
+      credit: 'Daniel Case via Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Bellagio_panorama_from_Lake_Como_ferry.jpg',
+      license: 'CC BY-SA 3.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/',
+    },
+    weather: 'Alpine lake · mild summers',
+    weatherDetails: { temp: 15, condition: 'Mild lake climate', wind: 'Lake breezes', sunlight: 'Bright summer days' },
+    highlights: 'Bellagio · Varenna · Villa gardens',
+    description: 'Dramatic Alpine peaks plunging straight into mirror-like water, grand neo-classical villas wrapped in cypress trees, polished mahogany Riva boats, and tranquil terrace breezes.',
+    whyVisit: `Carved deep into the foothills of the Italian Alps by prehistoric glaciers, Lake Como (Lago di Como) is the undisputed jewel of Northern Italy’s lake district. Shaped like an inverted "Y", this deep body of water has been the favored sanctuary of Roman emperors, European nobility, and global cinema icons for centuries. What makes Lake Como so mesmerizing is its dramatic verticality: forested alpine peaks rise sharply from the shoreline, while down at the water’s edge, a gentle, sheltered microclimate allows sub-tropical gardens, giant palms, azaleas, and climbing wisteria to flourish around opulent Belle Époque palaces.
+
+The heart of the lake is the Mid-Lake Triangle, where the lake’s three branches intersect. Here, pastel-painted villages sit across the water from one another, connected by a network of public passenger ferries. Bellagio, known as the "Pearl of the Lake," crowns the central promontory with cobbled stairways (salite) lined with silk boutiques, wine bars, and the manicured gardens of Villa Melzi. Across the water on the eastern shore lies Varenna, an ancient, romantic fishing village where colorful houses climb steeply from a lakeside promenade (Passeggiata degli Innamorati) beneath the medieval stone ruins of Castello di Vezio. To the west lies Tremezzina and Menaggio, home to some of the lake’s most legendary estates, including Villa Carlotta with its botanical gardens and Villa del Balbianello, famed for its sculpted holm oak trees and Hollywood film legacy.
+
+To truly understand Lake Como, you must experience it from both its tranquil waters and its soaring panoramic heights. Renting a classic wooden runabout or taking the public ferry allows you to admire the grand villa facades that are completely invisible from the narrow coastal roads. Up on the cliffs, away from the lakeside bustle, old mule paths connect sleepy stone hamlets where church bells chime across the valley. Dining along the lake showcases fresh freshwater catches: delicate risotto con filetti di pesce persico (perch risotto sautéed in browned butter and sage), cured lake whitefish (missoltini), and hearty polenta, accompanied by crisp white wines from the nearby Franciacorta region.`,
+    thingsToDo: [
+      'The panoramic hike to Santuario della Madonna di San Martino. Start in the quiet village of Griante (just above Cadenabbia). Follow the ancient cobbled path past fourteen small shrines on a 45-minute climb up the limestone cliff of Monte San Martino. Standing outside the tiny 16th-century chapel perched directly over the cliff edge rewards you with the single finest panoramic view in Northern Italy—looking directly across the lake\'s fork at Bellagio, Varenna, and the Grigne mountains.',
+      'Charter a wooden Riva speedboat to Villa del Balbianello. Take to the water with a private wooden motorboat. Approach the dramatic wooded promontory of Lenno from the lake, viewing the terraced gardens and loggia of Villa del Balbianello rising straight from the water.',
+      'Sunset stroll along Varenna’s "Lovers\' Walk." As the afternoon tour boats depart, walk the red-railed pedestrian pathway suspended over the water connecting Varenna’s ferry dock with its picturesque pebble-stone harbor. Sit at a lakeside cafe with a spritz as the alpine shadows stretch across the lake.',
+    ],
+    stayIn: 'Grand Hotel Tremezzo — A vibrant, family-owned art nouveau palace sitting proudly on the western shore of Lake Como. Boasting three swimming pools—including an iconic heated pool floating directly inside the lake itself—luxurious period interiors decorated in brilliant jewel tones, private beach access, and an ultra-exclusive parkland setting, it is the epitome of classic Italian lakeside glamour.',
+    scamShield: `The "Mid-Day Ferry Line" Nightmare: During summer months, ticket lines at the Bellagio and Varenna ferry docks can easily stretch to over an hour in direct sun, and foot passengers frequently miss full ferries. Buy a mid-lake day pass (Biglietto Giornaliero Centro Lago) online via the Navigazione Laghi portal or early in the morning to bypass the ticketing queues entirely.
+
+Unregulated Private Water Taxi Pricing: Hailing private motorboats directly at public docks without an advance booking often leads to astronomical, arbitrary quotes (€200+ for a 10-minute crossing). Use the reliable public passenger ferries or book verified private charters through your hotel concierge with a fixed price agreed upon in advance.
+
+Overpriced "Lakeside View" Restaurant Supplements: Certain waterside terraces in Bellagio add an automatic €5–€10 per person "vista lago" (lake view) surcharge on top of standard cover charges (coperto). Check the bottom of the printed menu for small-print table location fees before sitting down.`,
+    hotels: [{ name: 'Grand Hotel Tremezzo', neighbourhood: 'Tremezzina · western shore', description: 'A family-owned Art Nouveau palace with lakeside gardens, period interiors and three swimming pools.', priceBand: 'Check current rates', href: hotelLink }],
+    quickFacts: { bestFor: 'Ferry-hopping, villa gardens and Alpine scenery', idealStay: '3–4 days', bestMonths: 'May–June, September', airportToCentre: 'Milan Malpensa (MXP) and Linate (LIN) serve the area; continue by train, road and seasonal lake ferry.' },
+  },
+  {
+    name: 'Turin',
+    slug: 'turin',
+    country: 'Italy',
+    countrySlug: 'italy',
+    region: 'Piedmont',
+    airport: 'TRN',
+    image: '/turin-mole-antonelliana.jpg',
+    imageData: {
+      src: '/turin-mole-antonelliana.jpg',
+      alt: 'The Mole Antonelliana illuminated at dusk with the Alps in the background.',
+      caption: 'The Mole Antonelliana, Turin’s architectural symbol, at dusk.',
+      credit: 'Abbrey82 via Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Mole_Antonelliana_di_sera.jpg',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    },
+    weather: 'Continental · Alpine influence',
+    weatherDetails: { temp: 14, condition: 'Four distinct seasons', wind: 'Alpine breezes', sunlight: 'Bright summer days' },
+    highlights: 'Mole Antonelliana · Egyptian Museum · Historic cafés',
+    description: 'Regal Savoy royal boulevards, grand historic cafes serving bittersweet chocolate and espresso, aristocratic baroque palaces, and crisp Alpine breezes blowing down from the snow-covered peaks.',
+    whyVisit: `Turin is Northern Italy’s most aristocratic, criminally underrated cultural jewel. As the former capital of the Duchy of Savoy and the first unified capital of Italy in 1861, Torino carries a majestic, imperial elegance that feels far more Parisian than Mediterranean. Laid out in a rational Roman grid of wide, tree-lined boulevards, monumental public squares (piazze), and over 18 kilometers of grand uniform stone arcades, Turin was built to display royal wealth and intellectual refinement. Yet beneath this aristocratic surface lies a fascinating dual identity: this is also the industrial birthplace of Fiat automobiles, a global capital of chocolate and vermouth, and a city long rumored in European lore to sit at the intersection of white and black magic triangles.
+
+The city’s monumental core is Piazza Castello, framed by the imposing facades of Palazzo Madama and the Royal Palace of Turin (Palazzo Reale), home to the Savoy dynastic art collections and royal armory. Nearby stands the architectural symbol of the city, the Mole Antonelliana—a soaring, eccentric 167-meter masonry tower that now houses the world-class National Cinema Museum, offering an elevator ride through its cavernous dome. For art lovers, Turin's Museo Egizio holds the most extensive and significant collection of Egyptian antiquities outside of Cairo. Yet walking through the historic Quadrilatero Romano—the ancient Roman quarter—reveals a labyrinth of narrow cobbled alleys packed with independent artisan studios, contemporary art galleries, and vibrant modern installations like the famous Palazzo con il Piercing (Baci Urbani) at Via Palazzo di Città, where a modern steel ring pierces the 4th-floor corner of an 18th-century Baroque building.
+
+Turin’s culinary heritage is decadent, refined, and deeply influenced by neighboring France. This is the birthplace of Italian cafe culture, where writers, philosophers, and royalty debated politics inside gilded 18th-century coffeehouses wrapped in dark walnut wood and velvet upholstery. The city is obsessed with chocolate, having invented Gianduiotto (a smooth blend of cocoa and roasted Langhe hazelnuts). Dining revolves around the rich specialties of Piedmont: handmade Agnolotti del Plin (tiny pinched meat ravioli tossed in roast-beef pan drippings), wafer-thin raw veal tartare (Carne Cruda all'Albese), and decadent dishes shaved with fragrant white truffles from nearby Alba, washed down with legendary local Barolo and Barbaresco red wines.`,
+    thingsToDo: [
+      'Drink a historic "Bicerin" at Caffè Al Bicerin. Visit this intimate historic coffeehouse on Piazza della Consolata, serving patrons since 1763. Order the original Bicerin—a sacred, layered concoction of piping-hot espresso, melted bittersweet chocolate, and cold, fresh whipped cream served in a clear glass. Do not stir it; drink it through the layers as intended.',
+      'Hunt for modern art quirks in the historic center. Walk through the Quadrilatero Romano to the corner of Via Palazzo di Città and Piazzetta Corpus Domini. Look up to the fourth floor to spot the Palazzo con il Piercing—a massive steel hoop piercing through the corner of a classical 18th-century building, complete with painted drops of blue and red blood symbolizing Turin’s dual royal and working-class souls.',
+      'The classic Vermouth aperitivo in Piazza Vittorio Veneto. Visit the sprawling, arcaded square of Piazza Vittorio Veneto at dusk. Order an authentic red Vermouth di Torino (invented here by Antonio Benedetto Carpano in 1786) over ice with an orange twist, looking out across the Po River to the illuminated church of Gran Madre di Dio.',
+    ],
+    stayIn: 'Principi di Piemonte | UNA Esperienze — Housed in a grand 1930s Rationalist landmark tower right in the historic center. Featuring polished parquet floors, Carrara marble bathrooms, an opulent mosaic-lined subterranean wellness spa, and an extraordinary panoramic cocktail lounge, it combines historic Piedmontese grandeur with sleek modern luxury.',
+    scamShield: `Porta Nuova Station Luggage "Helpers": Outside the main train terminal of Torino Porta Nuova, persistent men offer to carry your bags or guide you toward taxi ranks and metro gates. Once they take hold of your luggage, they demand €10–€20 for a two-minute walk. Keep a firm grip on your bags and politely decline.
+
+Fake "Alba White Truffle" Oil Scams: Souvenir shops around high-traffic tourist avenues sell small glass bottles labeled "Olio al Tartufo Bianco di Alba" for €15–€25. Virtually all commercial truffle oil is made using synthetic petroleum-derived chemical aroma (2,4-dithiapentane) with zero actual truffles. Buy verified vacuum-sealed truffles or jarred pastes from certified regional delicatessens (gastronomie).
+
+Late-Night Valuables in San Salvario: The trendy neighborhood of San Salvario is fantastic for nightlife and craft beer, but the streets closest to the railway tracks can attract opportunistic pickpockets late on weekend nights. Keep your phone and wallet in secure front pockets.`,
+    hotels: [{ name: 'Principi di Piemonte | UNA Esperienze', neighbourhood: 'Historic centre', description: 'A landmark 1930s tower hotel with Piedmontese grandeur, a mosaic-lined wellness spa and a panoramic cocktail lounge.', priceBand: 'Check current rates', href: hotelLink }],
+    quickFacts: { bestFor: 'Museums, royal architecture, chocolate and aperitivo', idealStay: '2–3 days', bestMonths: 'April–June, September–October', airportToCentre: 'Torino Airport (TRN) connects to the city by bus and rail; check current routes and schedules.' },
+  },
+  {
+    name: 'Sorrento',
+    slug: 'sorrento',
+    country: 'Italy',
+    countrySlug: 'italy',
+    region: 'Campania',
+    airport: 'NAP',
+    image: '/sorrento-marina-grande.jpg',
+    imageData: {
+      src: '/sorrento-marina-grande.jpg',
+      alt: 'Marina Grande in Sorrento, with the Gulf of Naples and Mount Vesuvius beyond.',
+      caption: 'Marina Grande and the Gulf of Naples, viewed from above Sorrento.',
+      credit: 'Falk2 via Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:I08_329_Sorrento,_Bagni_S._Anna.jpg',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    },
+    weather: 'Coastal Mediterranean climate',
+    weatherDetails: { temp: 18, condition: 'Mild coastal climate', wind: 'Sea breezes', sunlight: 'Long summer days' },
+    highlights: 'Piazza Tasso · Marina Grande · Lemon groves',
+    description: 'Cliff-perched citrus gardens overlooking the sapphire Bay of Naples, the distant silhouette of Mount Vesuvius, grand Belle Époque terraces, and icy flutes of sweet limoncello.',
+    whyVisit: `Perched majestically upon sheer tufa cliffs that drop vertically into the clear waters of the Gulf of Naples, Sorrento is the civilized, sun-drenched gateway to both the Amalfi Coast and the island of Capri. While strictly speaking part of the Sorrentine Peninsula rather than the Amalfi Coast proper, Sorrento offers the perfect blend of coastal relaxation, world-class hospitality, and strategic logistics. Unlike the steep, car-free staircases of Positano, Sorrento is flat, walkable, and easy to navigate, built atop a natural clifftop terrace that catches cool sea breezes all through the Mediterranean summer.
+
+The town centers around Piazza Tasso, a bustling, sunlit square flanked by historic cafes, horse-drawn carriages, and the dramatic chasm of the Vallone dei Mulini (Valley of the Mills), an ancient green gorge overgrown with wild ferns where the ruins of a 10th-century flour mill sit frozen in time. From the main piazza, narrow, lively pedestrian lanes wind into the historic center, filled with family workshops practicing intarsio (traditional wooden marquetry), artisan leather sandal makers, and grocers piled high with the famous Limone di Sorrento IGP—massive, thick-skinned lemons prized for their aromatic essential oils. Wander through the quiet cloisters of the 14th-century Church of San Francesco, and you emerge onto the lush gardens of the Villa Comunale, where the panoramic cliff edge provides one of the most breathtaking views in Italy: a sweeping vista across the blue waters directly toward Mount Vesuvius.
+
+Down below the limestone cliffs, accessible by scenic elevators or walking paths cut into the rock, lies Marina Grande. This ancient, sheltered fishing village retains its authentic, sleepy maritime soul, where colorful wooden dories rest on the pebble beach, fishermen mend their nets along the sea wall, and family-owned trattorias serve fresh catch on rustic wooden decks suspended over the water. Dining in Sorrento combines coastal seafood with the rich agricultural bounty of the peninsula: handmade Gnocchi alla Sorrentina baked in clay pots with sweet tomato sauce and molten fresh mozzarella, spaghetti tossed with zucchini and provolone del Monaco (Spaghetti alla Nerano), followed by frosted glasses of homemade limoncello poured straight from the freezer.`,
+    thingsToDo: [
+      'Sunset spritz on the cliff edge at Villa Comunale. Head to the manicured public park of Villa Comunale an hour before twilight. Grab an outdoor table at the cliffside kiosk, order an Aperol Spritz, and watch the sun dip below the Mediterranean horizon while Mount Vesuvius turns from charcoal grey to a soft, dusky purple across the bay.',
+      'Seafood dinner down in Marina Grande. Walk down the ancient Greek stone ramp to the secluded fishing hamlet of Marina Grande. Dine on the wooden pier at Trattoria Da Emilia, sharing a platter of fried calamari, grilled sea bream, and house white wine with peach slices as the fishing boats rock gently against the docks.',
+      'Walk among the fragrant lemon groves at I Giardini di Cataldo. Escape the midday sun into this historic, family-run lemon orchard tucked right in the center of town. Walk beneath the shade of traditional wooden pergolas (pagliarelle), sample authentic limoncello made from ancestral family recipes, and taste fresh lemon gelato churned on-site.',
+    ],
+    stayIn: 'Grand Hotel Excelsior Vittoria — Perched dramatically on the cliff edge in the center of Sorrento since 1834, this legendary five-star luxury landmark is entered through a private Mediterranean park of olive and citrus trees. Featuring Belle Époque frescoes, antique furnishings, private elevators down to the harbor docks, and Michelin-starred dining on the terrace, it has hosted Richard Wagner, Oscar Wilde, and Sophia Loren.',
+    scamShield: `The Circumvesuviana Train Pickpocket Rings: The regional commuter train connecting Naples, Pompeii, and Sorrento is notorious for professional pickpocket teams. They create deliberate bottlenecks when boarding at Napoli Centrale, bumping into tourists carrying luggage to lift wallets and phones in seconds. Keep your valuables inside a secure neck pouch or money belt, or take the modern, air-conditioned Campania Express tourist train instead.
+
+Mass-Produced "Inlaid Wood" Souvenirs: Sorrento is world-famous for handcrafted wood marquetry (intarsio). However, many souvenir shops on main shopping lanes sell mass-produced wooden boxes with laser-printed decals imported from overseas. Look for certified artisan ateliers where you can see the craftsperson actively cutting veneers by hand with a fretsaw.
+
+The "Limoncello Factory" Free Tasting Pressure: Street shops offering "free shots" of limoncello often use aggressive sales tactics once you step inside, pushing marked-up bottles that contain artificial flavorings and corn syrup. Real artisan limoncello should contain only four ingredients: alcohol, water, sugar, and Sorrento lemon peels.`,
+    hotels: [{ name: 'Grand Hotel Excelsior Vittoria', neighbourhood: 'Piazza Tasso · clifftop', description: 'A landmark Sorrento hotel in a private citrus-and-olive garden, with Belle Époque interiors and views over the bay.', priceBand: 'Check current rates', href: hotelLink }],
+    quickFacts: { bestFor: 'Coastal stays, lemon groves and day trips', idealStay: '2–3 days', bestMonths: 'April–June, September–October', airportToCentre: 'Naples International Airport (NAP) is the nearest major airport; continue by rail, bus or seasonal ferry.' },
+  },
+  {
+    name: 'Positano',
+    slug: 'positano',
+    country: 'Italy',
+    countrySlug: 'italy',
+    region: 'Amalfi Coast',
+    airport: 'NAP / QSR',
+    image: '/positano-amalfi-coast.jpg',
+    imageData: {
+      src: '/positano-amalfi-coast.jpg',
+      alt: 'Positano’s pastel houses rise above the beach and Tyrrhenian Sea.',
+      caption: 'The hillside houses and beach of Positano on the Amalfi Coast.',
+      credit: 'Bernard Gagnon via Wikimedia Commons',
+      creditUrl: 'https://commons.wikimedia.org/wiki/File:Positano_(Italy)_02.jpg',
+      license: 'CC BY 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by/4.0/',
+    },
+    weather: 'Coastal Mediterranean climate',
+    weatherDetails: { temp: 18, condition: 'Mild coastal climate', wind: 'Sea breezes', sunlight: 'Long summer days' },
+    highlights: 'Spiaggia Grande · Fornillo · Cliffside lanes',
+    description: 'Sheer vertical pastel glamour, bright bougainvillea spilling over whitewashed stone, crisp white linen shirts, and glamorous sunset bellinis clinking on cliffside terraces.',
+    whyVisit: `Positano is the glittering crown jewel of the Amalfi Coast—an intoxicating, vertical stage-set that looks as if it were chiseled directly out of a dream. Built into a steep rock amphitheater plunging down into the Tyrrhenian Sea, Positano’s iconic pastel houses—painted in shades of peach, rose, ochre, and blinding white—are stacked so tightly on top of one another that the roof of one villa serves as the terrace of the next. John Steinbeck famously captured its surreal verticality in Harper’s Bazaar in 1953: "Positano bites deep. It is a dream place that isn’t quite real when you are there and becomes beckoningly real after you have gone."
+
+Living in Positano is an exercise in vertical stair-climbing. There is only one main road that winds in a single one-way loop through the upper town; everything else is navigated via the scalinatelle—a steep, labyrinthine network of ancient stone staircases, bougainvillea-shaded footpaths, and hidden alleyways. As you descend toward the water, the staircases are lined with upscale art galleries, bespoke tailors creating made-to-measure "Moda Positano" linen clothing, and cobblers crafting custom handmade leather sandals to your exact foot measurements while you wait. Dominating the lower town near the beach is the vibrant, yellow-and-green majolica-tiled dome of the Church of Santa Maria Assunta, home to a revered 12th-century Byzantine Black Madonna icon.
+
+At the foot of the village lies the Spiaggia Grande, the bustling main beach lined with iconic orange-and-blue umbrellas, chic beach clubs, and water taxis waiting to whisk glamorous visitors away to secluded coves. Yet for those who seek quiet beauty, a short coastal walk along the cliffside path leads to Fornillo Beach, a peaceful pebble bay framed by medieval watchtowers. Dining in Positano is pure coastal romance: candlelit tables set on cliffside terraces perched hundreds of feet above the dark sea, platters of raw red Mediterranean prawns (gamberi rossi), delicate handmade pasta tossed with sea urchin, and chilled bottles of Campania white wines enjoyed as the lights of the vertical village illuminate the cliffs like a field of fallen stars.`,
+    thingsToDo: [
+      'Sunset Bellinis at Franco’s Bar. Arrive 30 minutes before opening at this ultra-stylish open-air cliffside cocktail bar (part of the Le Sirenuse family). Sip a perfectly chilled champagne cocktail beneath a vibrant modern yellow fountain, looking straight out over the pastel pyramid of Positano as the golden hour turns to twilight.',
+      'Have custom leather sandals made to measure. Skip the mass-produced shoe shops. Walk into a heritage workshop like Safari or Artigianato Positano. Choose your leather straps, metallic buckles, and sole width; watch the craftsman nail, cut, and polish your custom sandals right before your eyes in twenty minutes.',
+      'Escape the crowds at Fornillo Beach. Take the scenic, cliff-hugging stone walkway (Via Positanesi d’America) from the main pier around the headland to Fornillo Beach. Rent a wooden sunbed at a relaxed beach club (like Da Ferdinando), swim in the crystal-clear waters away from the mega-yachts, and enjoy a cold glass of white wine with fresh clam pasta.',
+    ],
+    stayIn: 'Le Sirenuse — The definitive benchmark of high-glamour Italian coastal luxury. Once the private summer residence of the noble Sersale family, this blood-red 18th-century palazzo features museum-quality antiques, an iconic lemon-tree-draped pool terrace, a private wooden vintage yacht, and unobstructed, cinematic views looking straight across the vertical pastel amphitheater of Positano.',
+    scamShield: `The Spiaggia Grande Lounge Bed Shock: The prime front-row beach loungers on Positano’s main beach can cost anywhere from €80 to €150 per chair per day during July and August. Always confirm the exact price of the specific row you are sitting in before lying down, or head to the free public beach area (spiaggia libera) or over to Fornillo Beach for far more reasonable rates.
+
+The Luggage Porter Surprise: Due to Positano’s vertical stairs, taking heavy luggage down to your hotel is impossible on your own. Professional luggage porters waiting at the top road or ferry pier offer transport services. However, prices are charged per bag (typically €15–€20 per suitcase). Confirm the total cost before handing your bags over, or you may face a €100 bill for a family’s luggage.
+
+The "Reserved Taxi" Cancellation Scam: During peak season, local private taxi drivers sometimes accept airport transfer bookings from tourists, only to cancel at the last minute if a higher-paying VIP client offers a cash premium for a coastal ride. Always book transfers through reputable regional transfer agencies or your hotel’s front desk with written confirmation.`,
+    hotels: [{ name: 'Le Sirenuse', neighbourhood: 'Central Positano · above Spiaggia Grande', description: 'A celebrated 18th-century palazzo with antique interiors, a lemon-tree terrace and cinematic views across Positano.', priceBand: 'Check current rates', href: hotelLink }],
+    quickFacts: { bestFor: 'Coastal scenery, beach clubs and boutique shopping', idealStay: '2–3 days', bestMonths: 'May–June, September–early October', airportToCentre: 'Naples (NAP) is the main air gateway; Salerno (QSR) may suit some routes. Continue by road or seasonal ferry.' },
+  },
+  {
+    name: 'Istanbul', slug: 'istanbul', country: 'Turkey', countrySlug: 'turkey', region: 'Marmara', airport: 'IST / SAW',
+    image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Bosphorus_skyline_1.jpg/1280px-Bosphorus_skyline_1.jpg',
+    imageData: { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Bosphorus_skyline_1.jpg/1280px-Bosphorus_skyline_1.jpg', alt: 'Historic Istanbul skyline across the Bosphorus', caption: 'The Bosphorus skyline, where Europe and Asia meet.', credit: 'Jwslubbock via Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Bosphorus_skyline_1.jpg', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/' },
+    weather: 'Mild winters · warm summers', weatherDetails: { temp: 18, condition: 'Four-season city climate', wind: 'Bosphorus breezes', sunlight: 'Long summer days' }, highlights: 'Sultanahmet · Galata · Kadıköy',
+    description: 'A layered city of imperial monuments, ferry crossings, lively food streets and neighborhoods spanning two continents.',
+    whyVisit: `Istanbul is a city of overlapping worlds: Byzantine Constantinople, Ottoman capital and modern Turkish metropolis, all arranged around the Bosphorus. In Sultanahmet, Hagia Sophia and the Blue Mosque face one another across a historic square, while the Basilica Cistern reveals a quieter, subterranean side of the old city. The Topkapı Palace complex looks out over the water from the former imperial heart. These landmarks are extraordinary, but Istanbul is not a museum frozen in time; ferries, markets and neighbourhood streets keep daily life moving around them.\n\nCross the Galata Bridge among anglers and ferry commuters, then explore Karaköy’s old trading streets and the steep lanes climbing toward Galata Tower. Beyond the European shore, a public ferry carries you to Kadıköy, where produce markets, bookshops, cafés and meyhanes offer a lived-in counterpoint to the monumental sights. Üsküdar, on the Asian side, has its own waterfront mosques and sunset views back across the strait. The Bosphorus is not just scenery here: it is the city’s everyday crossroads, and a ferry ride is one of the simplest ways to feel its scale.\n\nEat as you wander: warm simit with tea, fish sandwiches near the water, lokum from a specialist shop, and a long meyhane meal of shared meze. Istanbul rewards a few unhurried days because its best moments are often between the headline sights: a ferry pulling away from the quay, the call to prayer echoing across rooftops, or a busy street settling into dinner.`,
+    thingsToDo: ['Ride a public ferry from Karaköy to Kadıköy near sunset; buy tea and simit on board.', 'Visit the Basilica Cistern early and book timed entry through its official ticket channel.', 'Book a traditional hamam session in advance and check what the service includes.'],
+    stayIn: 'Çırağan Palace Kempinski occupies a restored Ottoman palace on the Bosphorus; for a more connected city base, look around Karaköy or Sultanahmet.',
+    scamShield: 'Agree on prices before accepting shoe-shine services or restaurant items not requested. Decline invitations from strangers to continue to a second venue, and use official transit ticket machines rather than unsolicited ticket helpers.',
+    hotels: [{ name: 'Çırağan Palace Kempinski Istanbul', neighbourhood: 'Beşiktaş · Bosphorus', description: 'A restored Ottoman palace hotel on the European shore of the Bosphorus.', priceBand: 'Check current rates', href: hotelLink }],
+    quickFacts: { bestFor: 'History, food and cross-continental city life', idealStay: '3–5 days', bestMonths: 'April–May, September–October', airportToCentre: 'IST and SAW both connect to the city by public transport and taxi; check current routes and journey times.' },
+  },
+  {
+    name: 'Cappadocia', slug: 'cappadocia', country: 'Turkey', countrySlug: 'turkey', region: 'Central Anatolia', airport: 'NAV / ASR',
+    image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Hot_air_balloons_over_valleys_near_G%C3%B6reme%2C_Cappadocia_at_dawn.JPG/1280px-Hot_air_balloons_over_valleys_near_G%C3%B6reme%2C_Cappadocia_at_dawn.JPG',
+    imageData: { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Hot_air_balloons_over_valleys_near_G%C3%B6reme%2C_Cappadocia_at_dawn.JPG/1280px-Hot_air_balloons_over_valleys_near_G%C3%B6reme%2C_Cappadocia_at_dawn.JPG', alt: 'Hot-air balloons drifting over the valleys near Göreme at dawn', caption: 'Hot-air balloons rise over the valleys near Göreme at dawn.', credit: 'MusikAnimal via Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Hot_air_balloons_over_valleys_near_G%C3%B6reme,_Cappadocia_at_dawn.JPG', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' },
+    weather: 'Dry continental climate · cold winters', weatherDetails: { temp: 14, condition: 'Sunny days, cool nights', wind: 'Variable', sunlight: 'Bright high-altitude light' }, highlights: 'Göreme · Uçhisar · Rose Valley',
+    description: 'A Central Anatolian landscape of volcanic fairy chimneys, cave churches, underground cities and balloon-filled dawn skies.',
+    whyVisit: `Cappadocia is a landscape shaped by volcanoes, time and human ingenuity. Ash from ancient eruptions hardened into soft tuff, then wind and water carved it into sculptural pinnacles, ridges and honeycombed valleys. For centuries, people adapted this rock into homes, pigeon houses, chapels and entire underground settlements. The result is not one scenic viewpoint but a broad, inhabited region whose villages and valleys each reveal a different scale of that story.\n\nGöreme makes a practical base for the open-air museum, where rock-cut churches preserve vivid frescoes, and for walks through the surrounding valleys. Uçhisar’s natural citadel rises above the plain with expansive views; Ortahisar keeps a quieter village feel, while Mustafapaşa is known for historic stone houses and a different architectural character. Below ground, the vast complexes at Derinkuyu and Kaymaklı show how communities created refuge and shelter in the volcanic rock. Allow time to explore on foot, and remember that these are fragile heritage sites as well as dramatic scenery.\n\nThe dawn balloon flights are a striking way to see the terrain, but they depend on weather and aviation clearance, so a cancellation is part of the reality rather than a failure of the trip. From the ground, sunrise still brings changing light across the valleys. At dinner, look for testi kebabı, cooked in a sealed clay pot and opened at the table, alongside regional wines and other Anatolian dishes. Cappadocia is best when you balance the famous spectacle with quieter trails, village time and the stories held in the rock.`,
+    thingsToDo: ['Walk a marked section of Rose or Red Valley and check trail conditions before setting out.', 'Visit Göreme Open-Air Museum and protect the fragile frescoes by following site rules.', 'If booking a balloon flight, choose an appropriately licensed operator; flights can be cancelled for weather and safety.'],
+    stayIn: 'Museum Hotel in Uçhisar is a distinctive cave-suite stay; Göreme is convenient for first visits, tours and restaurants.',
+    scamShield: 'Book balloon flights with established, licensed operators and confirm cancellation and refund terms in writing. Use a pre-arranged shuttle or agree the full transfer fare before departure. Do not buy or attempt to export purported antiquities.',
+    hotels: [{ name: 'Museum Hotel', neighbourhood: 'Uçhisar', description: 'A restored cave-and-stone property with valley views and individually styled rooms.', priceBand: 'Check current rates', href: hotelLink }],
+    quickFacts: { bestFor: 'Landscape, hiking and cultural heritage', idealStay: '3–4 days', bestMonths: 'April–June, September–October', airportToCentre: 'Nevşehir (NAV) is closer; Kayseri (ASR) has more connections. Arrange onward transfers in advance.' },
+  },
+  {
+    name: 'Antalya', slug: 'antalya', country: 'Turkey', countrySlug: 'turkey', region: 'Turkish Riviera', airport: 'AYT',
+    image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Antalya_Kalei%C3%A7i_%C3%9C%C3%A7l%C3%BC_Kap%C4%B1_Hadrian_Kap%C4%B1s%C4%B1.jpg/1280px-Antalya_Kalei%C3%A7i_%C3%9C%C3%A7l%C3%BC_Kap%C4%B1_Hadrian_Kap%C4%B1s%C4%B1.jpg',
+    imageData: { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Antalya_Kalei%C3%A7i_%C3%9C%C3%A7l%C3%BC_Kap%C4%B1_Hadrian_Kap%C4%B1s%C4%B1.jpg/1280px-Antalya_Kalei%C3%A7i_%C3%9C%C3%A7l%C3%BC_Kap%C4%B1_Hadrian_Kap%C4%B1s%C4%B1.jpg', alt: 'Hadrian’s Gate, the Roman-era entrance to Antalya’s historic centre', caption: 'Hadrian’s Gate marks an entrance to Kaleiçi.', credit: 'Iamsinancelebi via Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Antalya_Kalei%C3%A7i_%C3%9C%C3%A7l%C3%BC_Kap%C4%B1_Hadrian_Kap%C4%B1s%C4%B1.jpg', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' },
+    weather: 'Mediterranean · hot dry summers', weatherDetails: { temp: 22, condition: 'Mild winters, sunny summers', wind: 'Coastal breezes', sunlight: 'Abundant sunshine' }, highlights: 'Kaleiçi · Roman Harbor · Düden Falls',
+    description: 'A Mediterranean city where Roman gates, Ottoman lanes, a working harbor and Taurus Mountain scenery meet.',
+    whyVisit: `Antalya is both a modern Mediterranean city and a gateway to a remarkably layered coast. Its old quarter, Kaleiçi, spills downhill from Hadrian’s Gate through lanes of Ottoman-era houses, small courtyards and restored stone buildings to the old harbor. Pause at the marina to look back at the cliffs, then follow the waterfront or climb back into the quieter lanes. Beyond the historic core, the city opens into long promenades and beaches: Konyaaltı sits beneath the dramatic Taurus Mountains, while Lara stretches east along a broad sandy shore.\n\nThe surrounding region gives Antalya unusual depth for a beach destination. Perge’s colonnaded streets, Aspendos’ celebrated Roman theatre and the mountain setting of Termessos each offer a different encounter with antiquity. The Düden waterfalls provide a closer, easier nature break, with the lower falls dropping toward the sea. These places are spread out, so plan excursions as full outings rather than trying to squeeze them between swims. In summer, early starts make both archaeological sites and outdoor walks more comfortable.\n\nAntalya’s food draws on the coast and the fertile hinterland: grilled fish, seasonal citrus, herbs and piyaz, a local white-bean salad enriched with tahini. The city works well for travellers who want to combine an atmospheric old town with swimming, mountain scenery and serious historical sites—and who like having a lively city to return to after a day out.`,
+    thingsToDo: ['Wander Kaleiçi in the late afternoon and descend to the old harbor.', 'Plan a day at Termessos only after checking access, weather and hiking conditions.', 'Visit the Düden Waterfalls and use official entry information for the relevant park.'],
+    stayIn: 'RuinAdalia Hotel sits in Kaleiçi above archaeological remains; choose Konyaaltı for a beach-focused stay and easy promenade access.',
+    scamShield: 'Check the printed menu and prices before ordering seafood or meze. Use the meter in licensed taxis or agree a fare clearly before travel; avoid paying unofficial ticket sellers.',
+    hotels: [{ name: 'RuinAdalia Hotel', neighbourhood: 'Kaleiçi', description: 'A heritage-style boutique stay in the old town, with archaeological remains incorporated into the setting.', priceBand: 'Check current rates', href: hotelLink }],
+    quickFacts: { bestFor: 'Old-town exploring, beaches and ancient sites', idealStay: '2–4 days', bestMonths: 'April–June, September–October', airportToCentre: 'Antalya Airport (AYT) connects to the centre by tram, bus and taxi; check current service.' },
+  },
+  {
+    name: 'Bodrum', slug: 'bodrum', country: 'Turkey', countrySlug: 'turkey', region: 'Aegean Coast', airport: 'BJV',
+    image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bodrum_Kalesi_ve_Mendirek_2015.jpg/1280px-Bodrum_Kalesi_ve_Mendirek_2015.jpg',
+    imageData: { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bodrum_Kalesi_ve_Mendirek_2015.jpg/1280px-Bodrum_Kalesi_ve_Mendirek_2015.jpg', alt: 'Bodrum Castle and the harbor breakwater', caption: 'Bodrum Castle and the harbor at the Aegean edge.', credit: 'Hamdigumus via Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Bodrum_Kalesi_ve_Mendirek_2015.jpg', license: 'CC0', licenseUrl: 'https://creativecommons.org/publicdomain/zero/1.0/' },
+    weather: 'Aegean · hot, dry summers', weatherDetails: { temp: 23, condition: 'Sunny coastal climate', wind: 'Meltemi breezes', sunlight: 'Long summer days' }, highlights: 'Bodrum Castle · Gümüşlük · Yalıkavak',
+    description: 'Aegean-white lanes, a historic harbor castle, quiet coves and the traditional wooden-boat culture of the Blue Cruise.',
+    whyVisit: `Once a sleepy, whitewashed sponge-diving village known in antiquity as Halicarnassus, Bodrum has become one of the Aegean’s most magnetic coastal escapes. Set on a sun-drenched peninsula between the Turkish mainland and the Greek Dodecanese, it brings together Greek, Byzantine and Ottoman heritage with an international, late-summer glamour. Its low-rise white buildings, blue shutters and flowering bougainvillea give the town a distinct visual identity, while the surrounding coves and hills make it feel far removed from a conventional resort strip.\n\nBodrum Town gathers around the twin bays and the imposing Castle of Saint Peter, built by the Knights Hospitaller in the fifteenth century and now home to the Museum of Underwater Archaeology. Wander the pebble-paved lanes between the harbor, small shops and open-air bars, then explore further along the peninsula: Yalıkavak pairs a glamorous marina with restaurants and designer boutiques, while Gümüşlük is a more unhurried fishing village, known for its waterfront seafood tables and the submerged remains of ancient Myndos. Each pocket has its own pace, so a car or local transport opens up a more varied stay.\n\nBodrum is also closely tied to the Blue Cruise, the tradition of sailing the coves and islands of the Gulf of Gökova aboard a wooden gulet. On land, meals celebrate the Aegean: fresh fish, wild herbs, olive oil and kabak çiçeği dolması—delicate squash blossoms filled with seasoned rice. Come for the sea and evenings outdoors, but leave room for the peninsula’s layered history and the quieter villages beyond the marina.`,
+    thingsToDo: ['Explore Bodrum Castle and check the museum’s current opening information.', 'Arrange a licensed small-group or private boat trip and confirm what is included.', 'Walk the Gümüşlük waterfront at dusk; ask for itemized prices before ordering seafood by weight.'],
+    stayIn: 'The Bodrum EDITION is a high-end Yalıkavak option; central Bodrum suits visitors who want to walk to the castle and harbor.',
+    scamShield: 'Ask beach clubs for the full written cover and minimum-spend terms before choosing a lounger. Confirm fish weight and total price before it is cooked, and use licensed boat operators with clear itineraries.',
+    hotels: [{ name: 'The Bodrum EDITION', neighbourhood: 'Yalıkavak', description: 'A contemporary resort above Yalıkavak Bay with private beach access and dining options.', priceBand: 'Check current rates', href: hotelLink }],
+    quickFacts: { bestFor: 'Aegean beaches, sailing and relaxed nights', idealStay: '3–5 days', bestMonths: 'May–June, September–October', airportToCentre: 'Milas–Bodrum Airport (BJV) is outside town; use a pre-booked transfer or scheduled service.' },
+  },
+  {
+    name: 'Marmaris', slug: 'marmaris', country: 'Turkey', countrySlug: 'turkey', region: 'Muğla · Aegean–Mediterranean coast', airport: 'DLM',
+    image: 'https://upload.wikimedia.org/wikipedia/commons/5/59/Bozburun_Harbor_Yachts_Turkey.jpg',
+    imageData: { src: 'https://upload.wikimedia.org/wikipedia/commons/5/59/Bozburun_Harbor_Yachts_Turkey.jpg', alt: 'Yachts moored in Bozburun Bay in the Marmaris district', caption: 'Yachts in Bozburun Bay, on the Marmaris peninsula.', credit: 'Mr. M. Canbalaban via Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:Bozburun_Harbor_Yachts_Turkey.jpg', license: 'CC BY-SA 3.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/' },
+    weather: 'Mediterranean · hot summers', weatherDetails: { temp: 22, condition: 'Sunny coastal climate', wind: 'Sea breezes', sunlight: 'Long summer days' }, highlights: 'Old Town · Marmaris Castle · Bozburun',
+    description: 'A sheltered harbor beneath pine-covered mountains, with a historic castle and access to the quieter Bozburun peninsula.',
+    whyVisit: `Marmaris curves around a sheltered bay where the Aegean and Mediterranean worlds meet, with pine-covered mountains dropping almost to the water. The central waterfront is lively and resort-oriented, but the lanes around Marmaris Castle offer a more intimate sense of the town’s history and harbor life. Follow the long seafront promenade toward İçmeler for an easy coastal walk, or take to the water to understand why the protected bays have made this stretch a favourite for sailing.\n\nBeyond the main resort, the wider peninsula rewards travellers willing to explore. The road toward Bozburun passes smaller settlements and quiet inlets; its working boatyards are part of a regional tradition of building wooden gulets. Nearby villages offer a calmer counterpoint to the marina and beach-club energy, with time for a swim, a harbor lunch or a slow drive through the hills. Boat trips make the coves accessible, but choose an operator with a clear route and realistic schedule.\n\nMarmaris is a good fit if you want comfortable beach infrastructure alongside opportunities to get away from it. The local table draws on seafood, olive oil, wild greens and pine honey from the surrounding forests. Stay close to the centre for easy access to restaurants and excursions, or choose a more secluded bay if the point of the trip is to trade nightlife for sea air and quiet mornings.`,
+    thingsToDo: ['Visit Marmaris Castle and the old town early, before the warmest part of the day.', 'Choose a small, licensed boat excursion and confirm stops, duration and return time.', 'Explore Bozburun’s harbor villages and try local pine honey from a reputable producer.'],
+    stayIn: 'D Maris Bay is a secluded luxury option on the peninsula; central Marmaris is practical for the marina, restaurants and transport.',
+    scamShield: 'Check drink and service prices before ordering in nightlife areas. For water sports, use established operators, read the rental terms and photograph equipment condition before setting off.',
+    hotels: [{ name: 'D Maris Bay', neighbourhood: 'Datça Peninsula · near Marmaris', description: 'A secluded coastal resort overlooking several coves on the peninsula.', priceBand: 'Check current rates', href: hotelLink }],
+    quickFacts: { bestFor: 'Harbor life, boat trips and pine-fringed coves', idealStay: '3–5 days', bestMonths: 'May–June, September–October', airportToCentre: 'Dalaman Airport (DLM) is the usual air gateway; plan the road transfer ahead.' },
+  },
+  {
+    name: 'Fethiye', slug: 'fethiye', country: 'Turkey', countrySlug: 'turkey', region: 'Turquoise Coast', airport: 'DLM',
+    image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%C3%96l%C3%BCdeniz_lagoon.jpg/1280px-%C3%96l%C3%BCdeniz_lagoon.jpg',
+    imageData: { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%C3%96l%C3%BCdeniz_lagoon.jpg/1280px-%C3%96l%C3%BCdeniz_lagoon.jpg', alt: 'The turquoise lagoon and forested coastline of Ölüdeniz near Fethiye', caption: 'Ölüdeniz’s Blue Lagoon, a short journey from Fethiye.', credit: 'Hsuparneeuq via Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:%C3%96l%C3%BCdeniz_lagoon.jpg', license: 'CC BY-SA 4.0', licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/' },
+    weather: 'Mediterranean · hot summers', weatherDetails: { temp: 22, condition: 'Sunny coastal climate', wind: 'Mountain and sea breezes', sunlight: 'Long summer days' }, highlights: 'Ölüdeniz · Lycian Way · Kayaköy',
+    description: 'A working harbor town and outdoor base for the Blue Lagoon, Lycian ruins, mountain trails and paragliding above the coast.',
+    whyVisit: `Fethiye is a working harbor town with a dramatic backdrop: pine-clad slopes, the curve of the gulf and the high ridgeline of Babadağ. Known in antiquity as Telmessos, it still carries its past in the rock-cut Tomb of Amyntas, carved into the cliffs above the centre. The town itself is a useful, lived-in base rather than a resort in isolation, with a waterfront promenade, markets and ferries linking the mainland to nearby islands and coves. Sections of the Lycian Way begin or pass nearby, bringing hikers into a landscape where mountain paths and turquoise water are never far apart.\n\nA short journey away, Ölüdeniz is famous for its sheltered lagoon and the contrast between brilliant blue water and steep green slopes. Babadağ draws paragliders, while boat trips reach places such as Butterfly Valley when conditions and access allow. Inland, Kayaköy’s abandoned stone houses form a poignant historical landscape and a striking change of pace from the beach. These excursions are spread across the region, so Fethiye is best approached as a base for several days rather than a checklist of quick stops.\n\nThe central fish market is one of the town’s most distinctive dining experiences: choose seafood from the stalls and ask a nearby restaurant to prepare it, confirming the price and cooking charge first. Elsewhere, look for seasonal produce, grilled fish and Turkish meze. Fethiye suits travellers who want a mix of active days and easy evenings—walking, swimming or sailing by day, then returning to a harbour town with enough local life to feel grounded.`,
+    thingsToDo: ['Visit Ölüdeniz and check beach access, local conditions and conservation rules.', 'Choose a licensed, insured paragliding company and verify pilot credentials and safety briefing.', 'Walk through Kayaköy respectfully and check current site access before visiting.'],
+    stayIn: 'Hillside Beach Club occupies a private cove outside town; stay near Fethiye marina for walkable dining and ferry access.',
+    scamShield: 'For paragliding, verify the operator’s credentials and insurance rather than choosing on price alone. Buy round-trip boat tickets to remote coves and confirm taxi fares or meters before departure.',
+    hotels: [{ name: 'Hillside Beach Club', neighbourhood: 'Kalemya Bay', description: 'A resort in a pine-fringed cove outside central Fethiye, with beach and wellness facilities.', priceBand: 'Check current rates', href: hotelLink }],
+    quickFacts: { bestFor: 'Outdoor activities, beaches and Lycian history', idealStay: '3–5 days', bestMonths: 'April–June, September–October', airportToCentre: 'Dalaman Airport (DLM) is the nearest major airport; continue by shuttle, bus or pre-booked transfer.' },
+  },
+  {
+    name: 'Izmir', slug: 'izmir', country: 'Turkey', countrySlug: 'turkey', region: 'Aegean Coast', airport: 'ADB',
+    image: 'https://upload.wikimedia.org/wikipedia/commons/f/fb/View_of_the_waterfront_at_Izmir%2C_Turkey%2C_in_September_1964.jpg',
+    imageData: { src: 'https://upload.wikimedia.org/wikipedia/commons/f/fb/View_of_the_waterfront_at_Izmir%2C_Turkey%2C_in_September_1964.jpg', alt: 'Historic waterfront view of Izmir, photographed in 1964', caption: 'A historical view of Izmir’s waterfront, photographed in 1964.', credit: 'U.S. Navy via Wikimedia Commons', creditUrl: 'https://commons.wikimedia.org/wiki/File:View_of_the_waterfront_at_Izmir,_Turkey,_in_September_1964.jpg', license: 'Public domain', licenseUrl: 'https://commons.wikimedia.org/wiki/Commons:Licensing' },
+    weather: 'Aegean · hot, dry summers', weatherDetails: { temp: 21, condition: 'Mild winters, sunny summers', wind: 'Aegean breezes', sunlight: 'Bright summer days' }, highlights: 'Kordon · Kemeraltı · Konak',
+    description: 'A relaxed Aegean metropolis of waterfront promenades, historic markets, Roman remains and easy rail links to ancient sites.',
+    whyVisit: `Izmir, ancient Smyrna, is a large, open-feeling Aegean city whose pleasures are as much about daily rhythm as monuments. The Kordon waterfront stretches along the gulf, where residents walk, cycle and gather for the evening light. Nearby Konak Square is marked by the delicate clock tower, and the Agora of Smyrna preserves Roman arches and colonnades amid the modern city. In Alsancak, leafy streets, cafés and restaurants give the centre a relaxed, contemporary energy.\n\nKemeraltı is the city’s historic commercial heart: a lively maze of covered lanes, small workshops, courtyards and traditional shops, with Kızlarağası Hanı offering a pause in the bustle. It is a place to browse rather than rush, especially if you enjoy seeing how a market district works beyond its most photogenic corners. Izmir’s food has its own character too. Try boyoz, the flaky pastry often eaten at breakfast, kumru sandwiches, local seafood and seasonal greens, alongside the city’s strong coffee and bakery culture.\n\nThe city also makes a practical base for exploring the Aegean coast and antiquity. Ephesus is a substantial day trip and deserves time for its archaeological site rather than a hurried stop; the Çeşme peninsula offers a different contrast of beaches, small towns and coastal scenery. Return to Izmir for an evening walk beside the gulf and dinner in Alsancak. It is an especially good choice for travellers who want a real city experience with history and easy onward journeys, not just a beach resort.`,
+    thingsToDo: ['Walk the Kordon near sunset and continue into Alsancak for dinner.', 'Explore Kemeraltı and Kızlarağası Hanı, keeping an eye on opening hours.', 'Plan a separate day for Ephesus; use official site ticket and transport information.'],
+    stayIn: 'Key Hotel overlooks the waterfront near Konak; Alsancak is a convenient base for cafés, dining and the Kordon.',
+    scamShield: 'Use official transit card machines or staffed sales points rather than unsolicited ticket assistance. Check the displayed menu and confirm any item priced by weight before ordering.',
+    hotels: [{ name: 'Key Hotel', neighbourhood: 'Konak Waterfront', description: 'A contemporary boutique hotel in a restored waterfront building with gulf views.', priceBand: 'Check current rates', href: hotelLink }],
+    quickFacts: { bestFor: 'Waterfront city life, markets and archaeological day trips', idealStay: '2–3 days', bestMonths: 'April–June, September–October', airportToCentre: 'Adnan Menderes Airport (ADB) connects to the centre by İZBAN rail, bus and taxi.' },
+  },
+  ...greeceDestinations,
+  ...canaryDestinations,
 ]
 
-export const countryFilters = ['Spain', 'Portugal', 'Italy', 'France', 'Greece']
+export const countryFilters = ['Spain', 'Portugal', 'Italy', 'Turkey', 'France', 'Greece']
 export const getDestination = (country: string, city: string) => destinations.find((item) => item.countrySlug === country.toLowerCase() && item.slug === city.toLowerCase())
