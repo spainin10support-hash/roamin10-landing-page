@@ -1,3 +1,4 @@
+import { canaryDestinations } from './canary-destinations'
 import { greeceDestinations } from './greece-destinations'
 
 export type HotelPick = {
@@ -910,6 +911,7 @@ The "Reserved Taxi" Cancellation Scam: During peak season, local private taxi dr
     quickFacts: { bestFor: 'Waterfront city life, markets and archaeological day trips', idealStay: '2–3 days', bestMonths: 'April–June, September–October', airportToCentre: 'Adnan Menderes Airport (ADB) connects to the centre by İZBAN rail, bus and taxi.' },
   },
   ...greeceDestinations,
+  ...canaryDestinations,
 ]
 
 export const countryFilters = ['Spain', 'Portugal', 'Italy', 'Turkey', 'France', 'Greece']
