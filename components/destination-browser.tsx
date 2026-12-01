@@ -16,11 +16,17 @@ if (destinations.some((destination) => destination.region === 'Balearic Islands'
 
 export function DestinationBrowser() {
   const [selectedFilter, setSelectedFilter] = useState('Spain')
-  const filteredDestinations = destinations.filter((destination) =>
-    selectedFilter === 'Canary Islands' || selectedFilter === 'Balearic Islands'
-      ? destination.region === selectedFilter
-      : destination.country === selectedFilter,
-  )
+  const filteredDestinations = destinations.filter((destination) => {
+    if (selectedFilter === 'Canary Islands' || selectedFilter === 'Balearic Islands') {
+      return destination.region === selectedFilter
+    }
+
+    if (selectedFilter === 'Spain') {
+      return destination.country === 'Spain' && destination.region !== 'Canary Islands' && destination.region !== 'Balearic Islands'
+    }
+
+    return destination.country === selectedFilter
+  })
 
   return (
     <section id="destinations" className="destinations-section">
