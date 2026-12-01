@@ -5,11 +5,19 @@ import Link from 'next/link'
 import { ArrowRight, Search } from 'lucide-react'
 import { countryFilters, destinations } from '@/lib/destinations'
 
-const availableCountries = new Set(destinations.map((destination) => destination.country))
+const destinationFilters = [...countryFilters, 'Canary Islands']
+const availableFilters = new Set(destinations.map((destination) => destination.country))
+if (destinations.some((destination) => destination.region === 'Canary Islands')) {
+  availableFilters.add('Canary Islands')
+}
 
 export function DestinationBrowser() {
-  const [selectedCountry, setSelectedCountry] = useState('Spain')
-  const filteredDestinations = destinations.filter((destination) => destination.country === selectedCountry)
+  const [selectedFilter, setSelectedFilter] = useState('Spain')
+  const filteredDestinations = destinations.filter((destination) =>
+    selectedFilter === 'Canary Islands'
+      ? destination.region === selectedFilter
+      : destination.country === selectedFilter,
+  )
 
   return (
     <section id="destinations" className="destinations-section">
@@ -20,37 +28,37 @@ export function DestinationBrowser() {
         </div>
         <div className="search-box"><Search size={17} /><span>Search 60+ Mediterranean cities...</span></div>
       </div>
-      <div className="filter-row" role="group" aria-label="Country guide availability">
-        {countryFilters.map((country) => {
-          const isAvailable = availableCountries.has(country)
-          const isSelected = selectedCountry === country
+      <div className="filter-row" role="group" aria-label="Destination guide availability">
+        {destinationFilters.map((filter) => {
+          const isAvailable = availableFilters.has(filter)
+          const isSelected = selectedFilter === filter
 
           return isAvailable ? (
             <button
-              key={country}
+              key={filter}
               type="button"
               className={`available-country${isSelected ? ' is-active' : ''}`}
               aria-pressed={isSelected}
-              onClick={() => setSelectedCountry(country)}
+              onClick={() => setSelectedFilter(filter)}
             >
-              <strong>{country}</strong>
+              <strong>{filter}</strong>
               <small>Available now</small>
             </button>
           ) : (
             <button
-              key={country}
+              key={filter}
               type="button"
               className="coming-soon-country"
-              title={`${country} guides are coming soon`}
+              title={`${filter} guides are coming soon`}
               disabled
             >
-              {country}<small>Coming soon</small>
+              {filter}<small>Coming soon</small>
             </button>
           )
         })}
       </div>
       <p className="country-selector-note" aria-live="polite">
-        Showing {selectedCountry} guides. More Mediterranean countries are on the way.
+        Showing {selectedFilter} guides. More Mediterranean destinations are on the way.
       </p>
       <div className="destination-grid">
         {filteredDestinations.map((destination) => (
