@@ -1,3 +1,4 @@
+import { balearicDestinations } from './balearic-destinations'
 import { canaryDestinations } from './canary-destinations'
 import { greeceDestinations } from './greece-destinations'
 
@@ -912,6 +913,7 @@ The "Reserved Taxi" Cancellation Scam: During peak season, local private taxi dr
   },
   ...greeceDestinations,
   ...canaryDestinations,
+  ...balearicDestinations,
 ]
 
 export const countryFilters = ['Spain', 'Portugal', 'Italy', 'Turkey', 'France', 'Greece']

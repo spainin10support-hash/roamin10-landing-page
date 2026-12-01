@@ -5,16 +5,19 @@ import Link from 'next/link'
 import { ArrowRight, Search } from 'lucide-react'
 import { countryFilters, destinations } from '@/lib/destinations'
 
-const destinationFilters = [...countryFilters, 'Canary Islands']
+const destinationFilters = [...countryFilters, 'Canary Islands', 'Balearic Islands']
 const availableFilters = new Set(destinations.map((destination) => destination.country))
 if (destinations.some((destination) => destination.region === 'Canary Islands')) {
   availableFilters.add('Canary Islands')
+}
+if (destinations.some((destination) => destination.region === 'Balearic Islands')) {
+  availableFilters.add('Balearic Islands')
 }
 
 export function DestinationBrowser() {
   const [selectedFilter, setSelectedFilter] = useState('Spain')
   const filteredDestinations = destinations.filter((destination) =>
-    selectedFilter === 'Canary Islands'
+    selectedFilter === 'Canary Islands' || selectedFilter === 'Balearic Islands'
       ? destination.region === selectedFilter
       : destination.country === selectedFilter,
   )
