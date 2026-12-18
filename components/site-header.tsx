@@ -33,7 +33,7 @@ export function SiteHeader({ cityPage = false }: SiteHeaderProps) {
     <Link className="brand" href="/"><img className="brand-logo" src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/icon-512-TFDNlprL9fflJnjafy37Ehvg0pyq75.png" alt="Roamin10" width="40" height="40" /><span>roamin<span>10</span></span></Link>
     <nav className={menuOpen ? 'open' : ''} aria-label="Primary navigation">
       {links.map((link) => <Link key={link.href} href={link.href} onClick={() => setMenuOpen(false)}>{link.label}</Link>)}
-      <a href="https://flights.roamin10.com" onClick={() => setMenuOpen(false)}>Flights</a>
+      <a href="/flights" onClick={() => setMenuOpen(false)}>Flights</a>
       <a href="https://roamin10.com/privacy.html" target="_blank" rel="noopener noreferrer" onClick={() => setMenuOpen(false)}>Privacy</a>
       <Link className="header-cta mobile-cta" href={ctaHref} onClick={() => setMenuOpen(false)}>{ctaLabel} <ArrowRight size={15} /></Link>
     </nav>
