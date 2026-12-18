@@ -30,7 +30,7 @@ export function SiteHeader({ cityPage = false }: SiteHeaderProps) {
   const ctaLabel = cityPage ? 'Explore the edit' : 'Explore the edit'
 
   return <header className={`site-header ${scrolled ? 'is-scrolled' : ''} ${hidden ? 'is-hidden' : ''}`}>
-    <Link className="brand" href="/"><img className="brand-logo" src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/icon-512-TFDNlprL9fflJnjafy37Ehvg0pyq75.png" alt="Roamin10" width="40" height="40" /><span>roamin<span>10</span></span></Link>
+    <Link className="brand" href="/"><img className="brand-logo" src="/roamin10-logo.png" alt="" width="40" height="40" /><span>roamin<span>10</span></span></Link>
     <nav className={menuOpen ? 'open' : ''} aria-label="Primary navigation">
       {links.map((link) => <Link key={link.href} href={link.href} onClick={() => setMenuOpen(false)}>{link.label}</Link>)}
       <a href="/flights" onClick={() => setMenuOpen(false)}>Flights</a>
