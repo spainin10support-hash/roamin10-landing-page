@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Compare flight options from hundreds of travel sites and find routes for your next Mediterranean getaway with Roamin10." />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#F5F0E7" />
+    <link rel="icon" href="/roamin10-logo.png" type="image/png" />
+    <link rel="canonical" href="https://www.roamin10.com/flights" />
+    <link rel="preconnect" href="https://tpwdgt.com" crossorigin />
+    <link rel="preconnect" href="https://tpembars.com" crossorigin />
+
+    <meta property="og:title" content="Search Flights for Your Next Journey | Roamin10" />
+    <meta property="og:description" content="Compare flight options from hundreds of travel sites and find routes for your next Mediterranean getaway with Roamin10." />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.roamin10.com/flights" />
+    <meta property="og:site_name" content="Roamin10" />
+    <meta property="og:image" content="[:og_image:]" />
+
+    <meta name="twitter:title" content="Search Flights for Your Next Journey | Roamin10" />
+    <meta name="twitter:description" content="Compare flight options from hundreds of travel sites and find routes for your next Mediterranean getaway with Roamin10." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="[:og_image:]" />
+    <title>Search Flights for Your Next Journey | Roamin10</title>
+
+<style>
+    :root {
+      --flight-champagne: #FDFBF7;
+      --flight-sand: #F5F0E7;
+      --flight-navy: #0F172A;
+      --flight-terracotta: #D96B43;
+      --flight-sea-blue: #245A72;
+      --tpwl-font-family: Arial;
+      --tpwl-headline-text: var(--flight-navy);
+      --tpwl-links: var(--flight-sea-blue);
+      --tpwl-main-text: var(--flight-navy);
+      --tpwl-search-form-background: var(--flight-sand);
+      --tpwl-search-result-background: var(--flight-champagne);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--flight-champagne); }
+    body { min-height: 100vh; color: var(--flight-navy); background: var(--flight-champagne); font-family: Arial, Helvetica, sans-serif; line-height: 1.5; }
+    body a { color: var(--flight-sea-blue); }
+    body a:focus-visible, button:focus-visible { outline: 3px solid var(--flight-terracotta); outline-offset: 3px; }
+    .tpwl-logo-header { padding: 24px max(24px, calc((100% - 1180px) / 2)) 44px; margin: 0; color: var(--flight-navy); background: var(--flight-sand); transform: none; }
+    .flights-header-top { display: flex; align-items: center; justify-content: space-between; gap: 20px; max-width: 1180px; margin: 0 auto; }
+    .tpwl-logo-header .tpwl-logo__wrapper { display: inline-flex; align-items: center; gap: 10px; margin: 0; color: var(--flight-navy); font: 700 20px/1 Georgia, 'Times New Roman', serif; letter-spacing: -.045em; }
+    .tpwl-logo__logo { display: block; width: 38px; height: 38px; flex: 0 0 38px; background: none; object-fit: contain; }
+    .flight-brand-wordmark span { color: var(--flight-terracotta); }
+    .flights-back-link { display: inline-flex; align-items: center; gap: 7px; padding: 10px 15px; border-radius: 999px; color: var(--flight-champagne); background: var(--flight-navy); font-size: 12px; font-weight: 700; text-decoration: none; transition: background-color .2s ease; }
+    .flights-back-link:hover { color: var(--flight-champagne); background: var(--flight-sea-blue); text-decoration: none; }
+    .flights-hero { max-width: 820px; margin: 52px auto 0; text-align: center; }
+    .flights-eyebrow { margin: 0 0 12px; color: var(--flight-sea-blue); font-size: 11px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    .flights-hero h1 { margin: 0; color: var(--flight-navy); font: 500 clamp(38px, 6vw, 68px)/1.06 Georgia, 'Times New Roman', serif; letter-spacing: -.045em; text-wrap: balance; }
+    .flights-hero > p:last-child { max-width: 610px; margin: 16px auto 0; color: var(--flight-sea-blue); font-size: 16px; line-height: 1.6; }
+    .tpwl-search-header { position: static; padding: 0 max(24px, calc((100% - 1180px) / 2)) 34px; background: var(--flight-sand); transform: none; }
+    .tpwl-search__wrapper { display: flex; justify-content: center; }
+    .tpwl__content { width: 100%; max-width: 1180px; min-width: 0; flex: 1 1 100%; }
+    .flights-search-heading { margin: 0 0 14px; color: var(--flight-navy); font: 500 22px/1.25 Georgia, 'Times New Roman', serif; }
+    .tpwl-main { background: var(--flight-champagne); }
+    .tpwl-tickets__wrapper { padding: 0 max(24px, calc((100% - 1180px) / 2)); }
+    .tpwl-widgets__wrapper { padding: 64px max(24px, calc((100% - 1180px) / 2)); margin: 0; background: var(--flight-champagne); }
+    .tpwl-widgets__wrapper h3 { margin: 0 0 10px; color: var(--flight-navy); font: 500 clamp(30px, 4vw, 44px)/1.1 Georgia, 'Times New Roman', serif; letter-spacing: -.04em; text-wrap: balance; }
+    .flights-destinations-intro { max-width: 600px; margin: 0 auto 28px; color: var(--flight-sea-blue); text-align: center; line-height: 1.6; }
+    .tpwl-widget-weedles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .tpwl-footer__wrapper { padding: 28px 24px; border-top: 1px solid var(--flight-sand); color: var(--flight-sea-blue); background: var(--flight-champagne); font-size: 13px; font-weight: 500; }
+    .tpwl-footer__copyright { margin-bottom: 12px; }
+    .tpwl-footer__links { flex-wrap: wrap; gap: 10px 22px; }
+    .tpwl-footer__links a { color: var(--flight-sea-blue); text-decoration: underline; text-underline-offset: 3px; }
+    .tpwl-cookie-banner { display: none; width: min(670px, calc(100% - 24px)); padding: 18px 20px; border-radius: 18px; color: var(--flight-champagne); background: var(--flight-navy); font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 1.5; box-shadow: 0 12px 40px rgba(15, 23, 42, .2); }
+    .tpwl-cookie-banner__logo { display: none; }
+    .tpwl-cookie-banner__actions { flex: 0 0 150px; }
+    .tpwl-cookie-banner__base-button { display: block; width: 100%; padding: 9px 10px; border: 0; border-radius: 999px; text-align: center; cursor: pointer; font: 700 13px/1.4 Arial, Helvetica, sans-serif; }
+    .tpwl-cookie-banner__accept { margin-bottom: 6px; color: var(--flight-champagne); background: var(--flight-sea-blue); }
+    .tpwl-cookie-banner__accept:hover { background: var(--flight-terracotta); }
+    .tpwl-cookie-banner__link { color: var(--flight-champagne); }
+
+    @media (max-width: 1175px) {
+      .tpwl-logo-header { padding: 24px 24px 38px; }
+      .tpwl-search-header { padding: 0 24px 28px; }
+      .tpwl__content { max-width: 100%; min-width: 0; }
+      .tpwl-tickets__wrapper { padding: 0 24px; }
+      .tpwl-widgets__wrapper { padding: 52px 24px; }
+      .tpwl-widget-weedles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .tpwl-cookie-banner { width: min(670px, calc(100% - 24px)); }
+    }
+
+    @media (max-width: 640px) {
+      .tpwl-logo-header { padding: 20px 18px 32px; }
+      .flights-header-top { gap: 12px; }
+      .tpwl-logo-header .tpwl-logo__wrapper { font-size: 19px; }
+      .flights-back-link { padding: 9px 11px; font-size: 11px; }
+      .flights-hero { margin-top: 40px; }
+      .flights-hero h1 { font-size: clamp(36px, 10vw, 52px); }
+      .flights-hero > p:last-child { font-size: 15px; }
+      .tpwl-search-header { padding: 0 18px 24px; }
+      .tpwl-tickets__wrapper { padding: 0 18px; }
+      .tpwl-widgets__wrapper { padding: 44px 18px; }
+      .tpwl-widgets__wrapper h3 { font-size: 34px; text-align: center; }
+      .flights-destinations-intro { font-size: 14px; }
+      .tpwl-widget-weedles { grid-template-columns: 1fr; }
+      .tpwl-footer__wrapper { padding: 24px 18px; }
+      .tpwl-footer__links { flex-direction: column; align-items: center; }
+      .tpwl-cookie-banner { align-items: stretch; gap: 12px; padding: 16px; }
+      .tpwl-cookie-banner__actions { display: flex; width: 100%; flex: 0; gap: 8px; }
+      .tpwl-cookie-banner__accept { margin: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+</style>
+
+    [:embed_script:]
+    [:cookie_policy_script:]
+  </head>
+
+  <body>
+    <header class="tpwl-logo-header">
+      <div class="flights-header-top">
+        <a class="tpwl-logo__wrapper" href="/" aria-label="Roamin10 home">
+          <img class="tpwl-logo__logo" src="/roamin10-logo.png" alt="Roamin10" width="38" height="38" />
+          <span class="flight-brand-wordmark">roamin<span>10</span></span>
+        </a>
+        <a class="flights-back-link" href="/">Back to Roamin10 <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="flights-hero">
+        <p class="flights-eyebrow">Flight search by Roamin10</p>
+        <h1>Search flights for your next journey</h1>
+        <p>Compare flight options from hundreds of travel sites and find a route that fits your next Mediterranean escape.</p>
+      </div>
+    </header>
+
+    <section class="tpwl-search-header" aria-labelledby="flight-search-heading">
+      <div class="tpwl-search__wrapper">
+        <div class="tpwl__content">
+          <h2 class="flights-search-heading" id="flight-search-heading">Where would you like to go?</h2>
+          <div id="tpwl-search"></div>
+        </div>
+      </div>
+    </section>
+
+    <main class="tpwl-main">
+      <div class="tpwl-tickets__wrapper">
+        <div class="tpwl__content">
+          <!-- Search results will be rendered here -->
+          <div id="tpwl-tickets"></div>
+        </div>
+      </div>
+
+      <div class="tpwl-widgets__wrapper">
+        <div class="tpwl__content">
+          <h3>Popular Mediterranean destinations</h3>
+          <p class="flights-destinations-intro">A little inspiration for the next place on your map.</p>
+          <!-- Popular destination widgets will be rendered here -->
+          <div id="tpwl-widget-weedles" class="tpwl-widget-weedles">
+            <!-- Change IATA code in data-destination attribute to show different destinations -->
+            <div class="tpwl-widget-weedle" data-destination="AGP" is="weedle"></div>
+            <div class="tpwl-widget-weedle" data-destination="BCN" is="weedle"></div>
+            <div class="tpwl-widget-weedle" data-destination="FCO" is="weedle"></div>
+            <div class="tpwl-widget-weedle" data-destination="LIS" is="weedle"></div>
+            <div class="tpwl-widget-weedle" data-destination="ATH" is="weedle"></div>
+            <div class="tpwl-widget-weedle" data-destination="PMI" is="weedle"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="tpwl-footer__wrapper">
+      <div class="tpwl__content">
+        <div class="tpwl-footer__copyright">Flight search powered by Travelpayouts. Roamin10 may earn a commission at no extra cost to you.</div>
+
+        <div class="tpwl-footer__links">
+          <a href="/privacy.html">Privacy &amp; Cookie Policy</a>
+          <a href="/">Roamin10 home</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Cookie policy banner will be rendered here -->
+    <div class="tpwl-cookie-banner" id="tpwl-cookie-banner">
+      <div class="tpwl-cookie-banner__logo"></div>
+      <div class="tpwl-cookie-banner__text">We use cookies to remember flight-search settings and selected filters. Read our Privacy &amp; Cookie Policy to learn more.</div>
+      <div class="tpwl-cookie-banner__actions">
+        <button class="tpwl-cookie-banner__base-button tpwl-cookie-banner__accept" id="tpwl-accept-cookie-btn" type="button">Accept</button>
+        <a class="tpwl-cookie-banner__base-button tpwl-cookie-banner__link" href="/privacy.html" target="_blank" rel="noopener noreferrer">Privacy policy</a>
+      </div>
+    </div>
+  </body>
+
+  <script>
+    // script is required to render popular destinations widgets
+    (function () {
+      const container = document.getElementById('tpwl-widget-weedles');
+      const weedleElements = container.querySelectorAll('div[is="weedle"]');
+
+      weedleElements.forEach(element => {
+        if (!TPWL_EXTRA) return;
+        const destination = element.getAttribute('data-destination');
+        const scriptElement = document.createElement('script');
+        scriptElement.async = 1;
+        scriptElement.src = `https://[:widget_domain:]/content?currency=${String(TPWL_EXTRA.currency).toLowerCase()}&trs=${TPWL_EXTRA.trs}&shmarker=${TPWL_EXTRA.marker}&destination=${destination}&target_host=${TPWL_EXTRA.domain}&locale=${TPWL_EXTRA.locale}&limit=6&powered_by=false&primary=%23${TPWL_EXTRA.link_color}&promo_id=4044&campaign_id=100`;
+        element.appendChild(scriptElement);
+      });
+    })();
+  </script>
+</html>
