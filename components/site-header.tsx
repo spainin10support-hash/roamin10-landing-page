@@ -4,9 +4,9 @@ import Link from 'next/link'
 import { ArrowRight, Menu, X } from 'lucide-react'
 import { useEffect, useState } from 'react'
 
-type SiteHeaderProps = { cityPage?: boolean }
+type SiteHeaderProps = { cityPage?: boolean; flightHref?: string }
 
-export function SiteHeader({ cityPage = false }: SiteHeaderProps) {
+export function SiteHeader({ cityPage = false, flightHref }: SiteHeaderProps) {
   const [scrolled, setScrolled] = useState(false)
   const [hidden, setHidden] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
@@ -24,8 +24,8 @@ export function SiteHeader({ cityPage = false }: SiteHeaderProps) {
   }, [])
 
   const links = cityPage
-    ? [{ label: 'Destinations', href: '/#destinations' }, { label: 'Forecasts', href: '/#forecasts' }, { label: 'Book a trip', href: '/#book' }]
-    : [{ label: 'Destinations', href: '#destinations' }, { label: 'Forecasts', href: '#forecasts' }, { label: 'Book a trip', href: '#book' }]
+    ? [{ label: 'Destinations', href: '/#destinations' }, { label: 'Flights', href: flightHref ?? '/#book' }, { label: 'Forecasts', href: '/#forecasts' }, { label: 'Book a trip', href: '/#book' }]
+    : [{ label: 'Destinations', href: '#destinations' }, { label: 'Flights', href: '#book' }, { label: 'Forecasts', href: '#forecasts' }, { label: 'Book a trip', href: '#book' }]
   const ctaHref = cityPage ? '/#destinations' : '#destinations'
   const ctaLabel = cityPage ? 'Explore the edit' : 'Explore the edit'
 
