@@ -1,6 +1,7 @@
 'use client'
 
 import Link from 'next/link'
+import { TRAVELPAYOUTS_FLIGHTS_URL } from '@/lib/affiliate'
 import { ArrowRight, Menu, X } from 'lucide-react'
 import { useEffect, useState } from 'react'
 
@@ -24,8 +25,8 @@ export function SiteHeader({ cityPage = false }: SiteHeaderProps) {
   }, [])
 
   const links = cityPage
-    ? [{ label: 'Destinations', href: '/#destinations' }, { label: 'Forecasts', href: '/#forecasts' }, { label: 'Book a trip', href: '/#book' }]
-    : [{ label: 'Destinations', href: '#destinations' }, { label: 'Forecasts', href: '#forecasts' }, { label: 'Book a trip', href: '#book' }]
+    ? [{ label: 'Destinations', href: '/#destinations' }, { label: 'Flights', href: TRAVELPAYOUTS_FLIGHTS_URL }, { label: 'Forecasts', href: '/#forecasts' }, { label: 'Book a trip', href: '/#book' }]
+    : [{ label: 'Destinations', href: '#destinations' }, { label: 'Flights', href: TRAVELPAYOUTS_FLIGHTS_URL }, { label: 'Forecasts', href: '#forecasts' }, { label: 'Book a trip', href: '#book' }]
   const ctaHref = cityPage ? '/#destinations' : '#destinations'
   const ctaLabel = cityPage ? 'Explore the edit' : 'Explore the edit'
 
