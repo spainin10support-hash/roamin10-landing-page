@@ -4,15 +4,7 @@ import { useEffect, useRef } from 'react'
 import { ArrowRight } from 'lucide-react'
 
 const FLIGHT_MAP_SRC =
-  'https://tpwdgt.com/content?currency=gbp&trs=606833&shmarker=712583&lat=51.5073509&lng=-0.1277583&powered_by=true&search_host=flights.roamin10.com%2Fflights&locale=en&origin=LON&value_min=0&value_max=1000000&round_trip=true&only_direct=false&radius=1&draggable=true&disable_zoom=false&show_logo=false&scrollwheel=false&primary=%23245a72&secondary=%23d96b43&light=%23ffffff&width=1100&height=380&zoom=2&promo_id=4054&campaign_id=100'
-
-function getFlightMapSrc() {
-  const url = new URL(FLIGHT_MAP_SRC)
-  if (window.matchMedia('(max-width: 640px)').matches) {
-    url.searchParams.set('zoom', '3')
-  }
-  return url.toString()
-}
+  'https://tpwdgt.com/content?currency=gbp&trs=606833&shmarker=712583&lat=51.5073509&lng=-0.1277583&powered_by=true&search_host=flights.roamin10.com%2Fflights&locale=en&origin=LON&value_min=0&value_max=1000000&round_trip=true&only_direct=false&radius=1&draggable=true&disable_zoom=false&show_logo=false&scrollwheel=false&primary=%23245a72&secondary=%23d96b43&light=%23ffffff&width=1100&height=380&zoom=3&promo_id=4054&campaign_id=100'
 const FLIGHTS_URL = 'https://flights.roamin10.com/?origin_iata=LON&currency=gbp'
 
 export function FlightPriceMap() {
@@ -31,7 +23,7 @@ export function FlightPriceMap() {
       const script = document.createElement('script')
       script.async = true
       script.charset = 'utf-8'
-      script.src = getFlightMapSrc()
+      script.src = FLIGHT_MAP_SRC
       script.onerror = () => {
         mount.dataset.tpWidgetLoaded = 'false'
         const fallback = document.createElement('p')
