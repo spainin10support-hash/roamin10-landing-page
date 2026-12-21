@@ -159,6 +159,9 @@ h1 em, h2 em { color: var(--terracotta); font-style: italic; }
 .forecast-temp { margin-top: 20px; font: 32px Georgia, serif; }
 .forecast-card p { margin: 2px 0 20px; color: var(--ink-soft); font-size: 11px; }
 .forecast-stats { display: flex; justify-content: space-between; color: #9299a3; font-size: 9px; }
+.forecast-attribution { margin: 18px 0 0; color: var(--ink-soft); font-size: 12px; line-height: 1.5; }
+.forecast-attribution a { text-decoration: underline; text-underline-offset: 3px; }
+.forecast-unavailable { color: var(--ink-soft); }
 .destinations-section { padding: 28px 0 90px; scroll-margin-top: 88px; }
 .section-heading.split { display: flex; align-items: end; justify-content: space-between; gap: 24px; }
 .search-box { display: flex; align-items: center; gap: 10px; width: min(100%, 330px); padding: 12px 14px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: #a49d93; }
