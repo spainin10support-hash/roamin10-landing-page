@@ -321,6 +321,10 @@ h1 em, h2 em { color: var(--terracotta); font-style: italic; }
 .editorial-section p { color: var(--ink-soft); line-height: 1.65; }
 .weather-row { display: flex; align-items: center; flex-wrap: wrap; gap: 15px; padding: 16px; border-radius: 14px; background: #f7f2e9; }
 .weather-row strong { font: 35px Georgia, serif; }.weather-row span { display: inline-flex; align-items: center; gap: 6px; color: var(--terracotta); font-weight: 800; }.weather-row small { color: var(--ink-soft); }.weather-attribution { margin: 10px 0 0 !important; font-size: 12px; line-height: 1.5; }.weather-attribution a { color: var(--terracotta); }
+.weather-packing { margin-top: 18px; padding: 18px; border: 1px solid var(--line); border-radius: 15px; background: #fffaf3; }
+.weather-packing h3 { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; color: var(--navy); font-size: 17px; }
+.weather-packing ul { display: grid; gap: 8px; margin: 0; padding-left: 19px; color: var(--ink-soft); font-size: 14px; line-height: 1.55; }
+.weather-packing li::marker { color: var(--terracotta); }
 .hotel-pick { margin-top: 14px; padding: 17px; border: 1px solid var(--line); border-radius: 15px; background: #fffaf3; }.hotel-pick h3 { margin: 0 0 4px; font-size: 21px; }.hotel-pick small { color: var(--terracotta); font-size: 10px; font-weight: 800; }.hotel-pick p { margin: 12px 0; }.hotel-pick a, .app-cta a, .static-booking a { display: inline-flex; align-items: center; gap: 6px; color: var(--navy); font-size: 11px; font-weight: 900; }.hotel-pick a:hover, .static-booking a:hover { color: var(--terracotta); }
 .turbopass-card { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; align-items: start; padding: 20px; border: 1px solid var(--line); border-radius: 15px; background: #fffaf3; }
 .turbopass-card .eyebrow { grid-column: 1; grid-row: 2; margin: 0; }
