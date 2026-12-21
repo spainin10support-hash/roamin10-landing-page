@@ -72,7 +72,7 @@ export function DestinationBrowser() {
                 <span>10-Min Read</span>
               </div>
               <div className="card-content">
-                <div className="card-line"><span>{destination.country} · {destination.region}</span><small>{destination.weather}</small></div>
+                <div className="card-line"><span>{destination.country} · {destination.region}</span></div>
                 <h3>{destination.name}</h3>
                 <p>{destination.highlights}</p>
                 <span className="card-link">Explore Guide <ArrowRight size={14} /></span>
