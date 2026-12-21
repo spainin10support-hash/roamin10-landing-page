@@ -325,6 +325,19 @@ h1 em, h2 em { color: var(--terracotta); font-style: italic; }
 .weather-packing h3 { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; color: var(--navy); font-size: 17px; }
 .weather-packing ul { display: grid; gap: 8px; margin: 0; padding-left: 19px; color: var(--ink-soft); font-size: 14px; line-height: 1.55; }
 .weather-packing li::marker { color: var(--terracotta); }
+.weather-forecast { margin-top: 28px; }
+.weather-forecast-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.weather-forecast-heading h3 { margin: 0 0 12px; color: var(--navy); font-size: 19px; }
+.weather-forecast-heading p { margin: 0; color: var(--ink-soft); font-size: 12px; }
+.weather-forecast-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+.weather-forecast-day { min-width: 0; padding: 12px 10px; border: 1px solid var(--line); border-radius: 13px; background: #fffaf3; }
+.weather-forecast-day time { display: block; color: var(--ink-soft); font-size: 11px; font-weight: 700; }
+.weather-forecast-day p { display: flex; align-items: center; gap: 6px; margin: 12px 0 10px; color: var(--terracotta); font-size: 12px; font-weight: 700; }
+.weather-forecast-day p svg { flex: 0 0 auto; }
+.weather-forecast-temperatures { display: flex; align-items: baseline; gap: 8px; color: var(--navy); }
+.weather-forecast-temperatures strong { font-size: 17px; }
+.weather-forecast-temperatures span { color: var(--ink-soft); font-size: 13px; }
+@media (max-width: 640px) { .weather-forecast-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .weather-forecast-day:last-child:nth-child(odd) { grid-column: 1 / -1; } }
 .hotel-pick { margin-top: 14px; padding: 17px; border: 1px solid var(--line); border-radius: 15px; background: #fffaf3; }.hotel-pick h3 { margin: 0 0 4px; font-size: 21px; }.hotel-pick small { color: var(--terracotta); font-size: 10px; font-weight: 800; }.hotel-pick p { margin: 12px 0; }.hotel-pick a, .app-cta a, .static-booking a { display: inline-flex; align-items: center; gap: 6px; color: var(--navy); font-size: 11px; font-weight: 900; }.hotel-pick a:hover, .static-booking a:hover { color: var(--terracotta); }
 .turbopass-card { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; align-items: start; padding: 20px; border: 1px solid var(--line); border-radius: 15px; background: #fffaf3; }
 .turbopass-card .eyebrow { grid-column: 1; grid-row: 2; margin: 0; }
