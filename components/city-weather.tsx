@@ -1,6 +1,6 @@
 import { CloudSun, Luggage, Wind } from 'lucide-react'
 import { getDestinationCoordinates } from '@/lib/destination-coordinates'
-import { describeWeather, getCurrentWeather } from '@/lib/weather'
+import { describeWeather, getCurrentWeather, getFiveDayForecast } from '@/lib/weather'
 
 type CityWeatherProps = {
   cityName: string
@@ -29,11 +29,23 @@ function getPackingTips(temperature: number, windSpeed: number, symbolCode?: str
   return tips.slice(0, 3)
 }
 
+function formatForecastDate(date: string) {
+  return new Intl.DateTimeFormat('en-GB', {
+    weekday: 'short',
+    day: 'numeric',
+    month: 'short',
+    timeZone: 'UTC',
+  }).format(new Date(`${date}T12:00:00Z`))
+}
+
 export async function CityWeather({ cityName, countrySlug, citySlug }: CityWeatherProps) {
   const coordinates = getDestinationCoordinates(countrySlug, citySlug)
-  const current = coordinates
-    ? await getCurrentWeather(coordinates.latitude, coordinates.longitude)
-    : null
+  const [current, forecast] = coordinates
+    ? await Promise.all([
+        getCurrentWeather(coordinates.latitude, coordinates.longitude),
+        getFiveDayForecast(coordinates.latitude, coordinates.longitude),
+      ])
+    : [null, []]
   const packingTips = current
     ? getPackingTips(current.temperature, current.windSpeed, current.symbolCode)
     : []
@@ -61,6 +73,26 @@ export async function CityWeather({ cityName, countrySlug, citySlug }: CityWeath
           <h3 id="weather-packing-title"><Luggage size={17} aria-hidden="true" /> What to pack today</h3>
           <ul>{packingTips.map((tip) => <li key={tip}>{tip}</li>)}</ul>
         </aside>
+      )}
+      {forecast.length > 0 && (
+        <section className="weather-forecast" aria-labelledby="weather-forecast-title">
+          <div className="weather-forecast-heading">
+            <h3 id="weather-forecast-title">5-day forecast</h3>
+            <p>Daily high / low</p>
+          </div>
+          <ul className="weather-forecast-grid">
+            {forecast.map((day) => (
+              <li className="weather-forecast-day" key={day.date}>
+                <time dateTime={day.date}>{formatForecastDate(day.date)}</time>
+                <p><CloudSun size={16} aria-hidden="true" /> {describeWeather(day.symbolCode)}</p>
+                <div className="weather-forecast-temperatures">
+                  <strong>{day.high}°</strong>
+                  <span>{day.low}°</span>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
       )}
       <p className="weather-attribution">
         Current conditions · Refreshes about every three hours · Weather data by{' '}
