@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: 'Roamin10 — Mediterranean Travel Guide & App',
   description: 'Discover Roamin10, the European travel app with city guides and premium planning features, plus 10 Minute Spain, free for now. Explore better with less searching.',
   alternates: { canonical: 'https://www.roamin10.com/' },
+  verification: {
+    google: 'fXkFLi4hHmMvwgnO2FnUbpKM6TWutAOUe03G1ty_UFU',
+  },
   generator: 'v0.app',
   icons: {
     icon: [
