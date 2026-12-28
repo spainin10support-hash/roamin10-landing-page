@@ -40,7 +40,6 @@ const groups: FeatureGroup[] = [
   {
     name: 'Plan controls',
     features: [
-      { name: 'Start 7-day free trial, then £14.99/year', free: included('Available'), premium: { included: false, label: '—' } },
       { name: 'Restore purchases', free: included(), premium: included() },
       { name: 'Manage subscription', free: included(), premium: included() },
     ],
@@ -64,7 +63,7 @@ export function FeatureComparison() {
             <a className="primary-btn app-intro-download" href="https://play.google.com/store/apps/details?id=com.roamin10.twa&pcampaignid=web_share" target="_blank" rel="noopener noreferrer">Download on Google Play <ArrowRight size={16} aria-hidden="true" /></a>
             <small>Free to install · Premium optional · Android</small>
           </div>
-          <a className="app-intro-compare-link" href="#roamin10-feature-details">See the 21-feature comparison <ChevronDown size={14} aria-hidden="true" /></a>
+          <a className="app-intro-compare-link" href="#roamin10-feature-details">See the 20-feature comparison <ChevronDown size={14} aria-hidden="true" /></a>
         </div>
         <figure className="app-intro-device" aria-labelledby="app-intro-device-caption">
           <div className="app-device-frame" aria-hidden="true">
@@ -85,7 +84,7 @@ export function FeatureComparison() {
     </div>
     <details className="feature-details" id="roamin10-feature-details">
       <summary className="feature-details-summary" aria-controls="feature-table-content">
-        <span className="feature-summary-copy"><strong>Compare Free and Premium</strong><small>All 21 features, usage limits, and the annual plan.</small></span>
+        <span className="feature-summary-copy"><strong>Compare Free and Premium</strong><small>All 20 features, usage limits, and the annual plan.</small></span>
         <span className="feature-summary-toggle"><span className="closed-copy">Show comparison</span><span className="open-copy">Hide comparison</span><ChevronDown size={18} aria-hidden="true" /></span>
       </summary>
       <div className="feature-details-content" id="feature-table-content">
@@ -105,7 +104,7 @@ export function FeatureComparison() {
           </table>
         </div>
         <div className="feature-comparison-footer">
-          <div><span className="feature-price-label">Premium</span><p>Try it free for 7 days, then £14.99/year.</p><small>Android app · Google Play</small></div>
+          <div><span className="feature-price-label">Premium</span><p>Royal Founder Deal: £14.99 for your first year, then £29.99/year. Auto-renews unless cancelled. Cancel before renewal in Google Play.</p><small>Android app · Google Play</small></div>
           <a className="primary-btn" href="https://play.google.com/store/apps/details?id=com.roamin10.twa&pcampaignid=web_share" target="_blank" rel="noopener noreferrer">Get Roamin10 <ArrowRight size={16} /></a>
         </div>
         <div className="feature-details-actions"><CollapseComparisonButton detailsId="roamin10-feature-details" /></div>
