@@ -11,10 +11,10 @@ export const revalidate = 10_800
 
 export const metadata: Metadata = {
   title: 'Roamin10 App: Free vs Premium Features & Pricing',
-  description: 'Compare Roamin10 Free and Premium: AI itineraries, Sarah chat, live travel research, offline guides, route planning and more. Try Premium free for 7 days, then £14.99/year.',
+  description: 'Compare Roamin10 Free and Premium: AI itineraries, Sarah chat, live travel research, offline guides, route planning and more. Royal Founder Deal: £14.99 for your first year, then £29.99/year. Auto-renews unless cancelled. Cancel before renewal in Google Play.',
   openGraph: {
     title: 'Roamin10 App: Free vs Premium Features & Pricing',
-    description: 'Compare Roamin10 Free and Premium features, including Sarah AI, travel guides, offline downloads and the 7-day trial.',
+    description: 'Compare Roamin10 Free and Premium features, including Sarah AI, travel guides, offline downloads. Royal Founder Deal: £14.99 for your first year, then £29.99/year. Auto-renews unless cancelled. Cancel before renewal in Google Play.',
     url: 'https://www.roamin10.com/',
     siteName: 'Roamin10',
     type: 'website',
