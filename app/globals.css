@@ -335,6 +335,7 @@ h1 em, h2 em { color: var(--terracotta); font-style: italic; }
 .city-question-cta:focus-visible { outline: 3px solid var(--terracotta); outline-offset: 3px; }
 @media (max-width: 640px) { .city-question { padding: 21px 18px 18px; border-radius: 17px; } .city-question h2 { font-size: clamp(27px, 7.2vw, 34px); } }
 @media (max-width: 440px) { .city-question-cta { width: 100%; } }
+@media (max-width: 360px) { .city-question-cta { gap: 6px; padding-inline: 10px; } }
 @media (prefers-reduced-motion: reduce) { .city-question-cta { transition: none !important; } }
 .weather-row { display: flex; align-items: center; flex-wrap: wrap; gap: 15px; padding: 16px; border-radius: 14px; background: #f7f2e9; }
 .weather-row strong { font: 35px Georgia, serif; }.weather-row span { display: inline-flex; align-items: center; gap: 6px; color: var(--terracotta); font-weight: 800; }.weather-row small { color: var(--ink-soft); }.weather-attribution { margin: 10px 0 0 !important; font-size: 12px; line-height: 1.5; }.weather-attribution a { color: var(--terracotta); }
