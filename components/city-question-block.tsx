@@ -1,20 +1,5 @@
 import { ArrowRight } from 'lucide-react'
-
-type CityQuestion = {
-  question: string
-  answerLead: string
-  answer: string
-  appLine: string
-}
-
-const CITY_QUESTIONS: Partial<Record<string, CityQuestion>> = {
-  alicante: {
-    question: 'Can you do Alicante without a car?',
-    answerLead: 'Yes — base yourself in Ensanche Diputación.',
-    answer: 'The beach, station and old town are all walkable, and the castle lift saves your legs in summer. You only need wheels for day trips.',
-    appLine: 'Sarah can plan your first Alicante day free. Android only.',
-  },
-}
+import { CITY_QUESTIONS } from '@/lib/city-questions'
 
 const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.roamin10.twa&pcampaignid=web_share'
 
